@@ -1,0 +1,2778 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - link [ref=e7] [cursor=pointer]:
+      - /url: /?chat_enter_method=new_chat
+    - link "新建会话 ⌘ K" [ref=e9] [cursor=pointer]:
+      - /url: /?chat_enter_method=new_chat
+      - generic [ref=e10]:
+        - img [ref=e11]
+        - text: 新建会话
+      - generic [ref=e14]:
+        - generic [ref=e15]: ⌘
+        - generic [ref=e16]: K
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - list [ref=e19]:
+          - listitem [ref=e20]:
+            - link "PPT" [ref=e21] [cursor=pointer]:
+              - /url: /slides
+              - generic [ref=e22]:
+                - img [ref=e23]
+                - generic [ref=e25]: PPT
+          - listitem [ref=e26]:
+            - link "文档" [ref=e27] [cursor=pointer]:
+              - /url: /docs
+              - generic [ref=e28]:
+                - img [ref=e29]
+                - generic [ref=e32]: 文档
+          - listitem [ref=e33]:
+            - link "深度研究" [ref=e34] [cursor=pointer]:
+              - /url: /deep-research
+              - generic [ref=e35]:
+                - img [ref=e36]
+                - generic [ref=e38]: 深度研究
+          - listitem [ref=e39]:
+            - link "网站" [ref=e40] [cursor=pointer]:
+              - /url: /websites
+              - generic [ref=e41]:
+                - img [ref=e42]
+                - generic [ref=e45]: 网站
+          - listitem [ref=e46]:
+            - link "表格" [ref=e47] [cursor=pointer]:
+              - /url: /sheets
+              - generic [ref=e48]:
+                - img [ref=e49]
+                - generic [ref=e51]: 表格
+          - listitem [ref=e52]:
+            - link "Agent 集群" [ref=e53] [cursor=pointer]:
+              - /url: /agent-swarm
+              - generic [ref=e54]:
+                - img [ref=e55]
+                - generic [ref=e57]: Agent 集群
+        - link "Kimi Code" [ref=e58] [cursor=pointer]:
+          - /url: /code?from=kimi_homepage_sidebar
+          - img [ref=e59]
+          - generic [ref=e62]: Kimi Code
+        - generic [ref=e63]:
+          - generic [ref=e64] [cursor=pointer]:
+            - img [ref=e65]
+            - generic [ref=e67]:
+              - text: Kimi Claw
+              - generic [ref=e68]: Beta
+            - button [ref=e72]:
+              - img [ref=e74]
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - list
+      - generic [ref=e77]:
+        - img [ref=e78]
+        - generic [ref=e80]: 历史会话
+      - generic [ref=e2801] [cursor=pointer]: 登录以同步历史会话
+    - generic [ref=e81]:
+      - generic [ref=e82] [cursor=pointer]:
+        - img [ref=e83]
+        - generic [ref=e86]: 获取应用程序
+      - generic [ref=e87]:
+        - list [ref=e2802]:
+          - listitem [ref=e2803]:
+            - generic [ref=e2804] [cursor=pointer]:
+              - img [ref=e2805]
+              - generic [ref=e2807]: 关于我们
+          - listitem [ref=e2808]:
+            - generic [ref=e2809] [cursor=pointer]:
+              - img [ref=e2810]
+              - generic [ref=e2813]: Language
+          - listitem [ref=e2814]:
+            - generic [ref=e2815] [cursor=pointer]:
+              - img [ref=e2816]
+              - generic [ref=e2819]: 帮助
+        - generic [ref=e2820]:
+          - generic [ref=e2822] [cursor=pointer]:
+            - img "虚拟用户" [ref=e2824]
+            - generic [ref=e2825]: 登录
+          - img [ref=e2827] [cursor=pointer]
+  - generic [ref=e95]:
+    - generic [ref=e96]:
+      - img [ref=e99] [cursor=pointer]
+      - heading "多卡消耗原因" [level=2] [ref=e102]
+    - generic [ref=e104]:
+      - generic [ref=e106]:
+        - generic [ref=e113]:
+          - generic [ref=e114]:
+            - generic [ref=e116]:
+              - generic [ref=e117] [cursor=pointer]:
+                - generic [ref=e118]:
+                  - img [ref=e119]
+                  - generic [ref=e121]: 代币消耗：daemon 过滤、元技能注入
+                - img [ref=e123]
+              - generic [ref=e127]:
+                - generic [ref=e128]: 用户让我继续，我需要继续深入分析 Multica 耗 token 的原因。之前我已经看了 GitHub 仓库的代码，但 daemon.go 文件一直无法打开。让我尝试其他方式来获取代码，或者通过搜索来找到更多关于 token 消耗的具体原因。
+                - generic [ref=e129]: 让我搜索更多关于 Multica 的 token 消耗问题，特别是：
+                - list [ref=e130]:
+                  - listitem [ref=e131]:
+                    - generic [ref=e132]: daemon.go 中的 token 过滤逻辑
+                  - listitem [ref=e133]:
+                    - generic [ref=e134]: meta skill 注入机制
+                  - listitem [ref=e135]:
+                    - generic [ref=e136]: 系统提示词膨胀问题
+                  - listitem [ref=e137]:
+                    - generic [ref=e138]: 多轮对话的 token 开销
+                - generic [ref=e139]: 另外，我也应该查看 Multica 的 issue 中关于 token 的讨论。
+            - generic [ref=e143] [cursor=pointer]:
+              - generic [ref=e144]:
+                - img [ref=e145]
+                - generic [ref=e147]: 搜索网页
+              - generic [ref=e149]: multica daemon.go token filter zero usage multica meta skill CLAUDE.md injection code multica system prompt bloat token
+              - generic [ref=e150]:
+                - generic [ref=e151]: 21 个结果
+                - img [ref=e152]
+            - generic [ref=e155]:
+              - generic [ref=e156] [cursor=pointer]:
+                - generic [ref=e157]:
+                  - img [ref=e158]
+                  - generic [ref=e160]: daemon token 过滤注入
+                - img [ref=e162]
+              - generic [ref=e166]:
+                - generic [ref=e167]: 用户让我继续分析 Multica 耗 token 的原因。我已经搜索到了很多有价值的信息，现在让我整理一下发现的关键点：
+                - list [ref=e168]:
+                  - listitem [ref=e169]:
+                    - generic [ref=e170]:
+                      - strong [ref=e171]: Token 统计 Bug（已修复）
+                      - text: ：
+                      - code [ref=e172]: claude.go
+                      - text: "中之前只读取 assistant message 的 usage（stream-json 模式下永远是 0），导致 daemon.go:1131 过滤掉所有零值 usage，无法正确统计 token。这个问题在 #728 中被修复，现在会正确读取 result message 中的 modelUsage。"
+                  - listitem [ref=e173]:
+                    - generic [ref=e174]:
+                      - strong [ref=e175]: 硬编码 Workflow 注入
+                      - text: ：
+                      - code [ref=e176]: buildMetaSkillContent()
+                      - text: 在
+                      - code [ref=e177]: server/internal/daemon/execenv/runtime_config.go
+                      - text: 中硬编码了一个固定 workflow（checkout → implement → push → create PR → status update），注入到每个 agent 的 CLAUDE.md 中。这会导致：
+                    - list [ref=e178]:
+                      - listitem [ref=e179]:
+                        - generic [ref=e180]: 每个任务都携带大量与任务无关的 workflow 指令
+                      - listitem [ref=e181]:
+                        - generic [ref=e182]: 即使是 Architect（只做设计）也会被强制要求写代码
+                      - listitem [ref=e183]:
+                        - generic [ref=e184]: 技能（Skills）和 instructions 难以覆盖硬编码 workflow
+                  - listitem [ref=e185]:
+                    - generic [ref=e186]:
+                      - strong [ref=e187]: Meta Skill 注入机制
+                      - text: ：Multica 在每个任务的 workdir 根目录注入 CLAUDE.md，包含：
+                    - list [ref=e188]:
+                      - listitem [ref=e189]:
+                        - generic [ref=e190]: Agent 身份描述
+                      - listitem [ref=e191]:
+                        - generic [ref=e192]: 可用 CLI 命令目录（multica issue 等）
+                      - listitem [ref=e193]:
+                        - generic [ref=e194]: 硬编码的 Workflow
+                      - listitem [ref=e195]:
+                        - generic [ref=e196]: 项目资源（resources.json）
+                  - listitem [ref=e197]:
+                    - generic [ref=e198]:
+                      - strong [ref=e199]: Skill 系统的 Token 开销
+                      - text: ：根据 Claude Skills 的架构分析，每次 skill 调用会注入 2 条消息（metadata + skill prompt），skill prompt 通常 500-5000 词，带来显著的 token 开销。
+                  - listitem [ref=e200]:
+                    - generic [ref=e201]:
+                      - strong [ref=e202]: MCP 配置问题
+                      - text: ：
+                      - code [ref=e203]: "--strict-mcp-config"
+                      - text: 导致用户 MCP 无法加载，但这不是直接的 token 问题。
+                  - listitem [ref=e204]:
+                    - generic [ref=e205]:
+                      - strong [ref=e206]: Context Window 监控缺失
+                      - text: ：#2038 提到 Multica 缺乏 context window 利用率监控，用户无法知道 session 是否接近上下文限制。
+                  - listitem [ref=e207]:
+                    - generic [ref=e208]:
+                      - strong [ref=e209]: Claude Code -p 模式的计费变化
+                      - text: ：从 2026年6月15日起，
+                      - code [ref=e210]: claude -p
+                      - text: （headless 模式）将使用单独的 "Agent SDK credit" 池，不再覆盖 Pro/Max 订阅配额。
+                - generic [ref=e211]: 现在让我尝试获取更多关于 daemon.go 中 token 过滤和注入机制的具体代码。
+            - generic [ref=e215] [cursor=pointer]:
+              - generic [ref=e216]:
+                - img [ref=e217]
+                - generic [ref=e219]: 搜索网页
+              - generic [ref=e221]: multica daemon.go:1131 token filter code snippet multica buildMetaSkillContent runtime_config.go code multica CLAUDE.md inject per task token overhead
+              - generic [ref=e222]:
+                - generic [ref=e223]: 16 个结果
+                - img [ref=e224]
+            - generic [ref=e227]:
+              - generic [ref=e228] [cursor=pointer]:
+                - generic [ref=e229]:
+                  - img [ref=e230]
+                  - generic [ref=e232]: buildMetaSkill 大小
+                - img [ref=e234]
+              - generic [ref=e238]:
+                - generic [ref=e239]: 现在我已经收集了大量关于 Multica 耗 token 原因的信息。让我整理一下关键发现：
+                - list [ref=e240]:
+                  - listitem [ref=e241]:
+                    - generic [ref=e242]:
+                      - strong [ref=e243]: Token 统计 Bug（已修复）
+                      - text: ：
+                      - code [ref=e244]: claude.go
+                      - text: "之前只读取 assistant message 的 usage（stream-json 模式下永远是 0），daemon.go:1131 过滤掉零值，导致无法正确统计。已在 #728 修复。"
+                  - listitem [ref=e245]:
+                    - generic [ref=e246]:
+                      - strong [ref=e247]: Meta-Skill 注入膨胀
+                      - text: ：每个任务都会在 workdir 根目录注入 CLAUDE.md/AGENTS.md/GEMINI.md，内容由
+                      - code [ref=e248]: buildMetaSkillContent()
+                      - text: 生成，包含：
+                    - list [ref=e249]:
+                      - listitem [ref=e250]:
+                        - generic [ref=e251]: Identity block（agent 身份描述）
+                      - listitem [ref=e252]:
+                        - generic [ref=e253]: CLI catalog（所有 multica 子命令）
+                      - listitem [ref=e254]:
+                        - generic [ref=e255]: Hard rules（--output json, --content-stdin 等）
+                      - listitem [ref=e256]:
+                        - generic [ref=e257]: Provider-specific gotchas
+                      - listitem [ref=e258]:
+                        - generic [ref=e259]: Workflow section（硬编码的 7 步 workflow）
+                      - listitem [ref=e260]:
+                        - generic [ref=e261]: Workspace Context（如果设置）
+                      - listitem [ref=e262]:
+                        - generic [ref=e263]: Project Context（如果设置）
+                      - listitem [ref=e264]:
+                        - generic [ref=e265]: Agent Instructions
+                  - listitem [ref=e266]:
+                    - generic [ref=e267]:
+                      - strong [ref=e268]: 硬编码 Workflow 问题
+                      - text: ：
+                      - code [ref=e269]: buildMetaSkillContent()
+                      - text: 硬编码了固定 workflow（checkout → implement → push → create PR → status update），注入到所有 agent 的 CLAUDE.md 中，不管 agent 角色是什么。这导致：
+                    - list [ref=e270]:
+                      - listitem [ref=e271]:
+                        - generic [ref=e272]: 大量与任务无关的指令占用上下文
+                      - listitem [ref=e273]:
+                        - generic [ref=e274]: Skills 和 instructions 难以覆盖硬编码 workflow
+                      - listitem [ref=e275]:
+                        - generic [ref=e276]: 即使是 Architect（只做设计）也会被强制要求写代码
+                  - listitem [ref=e277]:
+                    - generic [ref=e278]:
+                      - strong [ref=e279]: Skill 系统 Token 开销
+                      - text: ：根据 Claude Skills 架构分析，skill 调用会注入 2 条消息（metadata + skill prompt），skill prompt 通常 500-5000 词，带来显著 token 开销。
+                  - listitem [ref=e280]:
+                    - generic [ref=e281]:
+                      - strong [ref=e282]: Context Window 监控缺失
+                      - text: ：#2038 提到 Multica 缺乏 context window 利用率监控。
+                  - listitem [ref=e283]:
+                    - generic [ref=e284]:
+                      - strong [ref=e285]: Claude Code -p 模式计费变化
+                      - text: ：2026年6月15日起，
+                      - code [ref=e286]: claude -p
+                      - text: 将使用单独的 "Agent SDK credit" 池。
+                  - listitem [ref=e287]:
+                    - generic [ref=e288]:
+                      - strong [ref=e289]: OpenClaw 等 runtime 的 inline 注入问题
+                      - text: ：#2353 提到 OpenClaw 等 runtime 不读取 workdir 的 AGENTS.md，而是通过
+                      - code [ref=e290]: "--message"
+                      - text: inline 注入 system prompt，导致重复注入或注入失败。
+                  - listitem [ref=e291]:
+                    - generic [ref=e292]:
+                      - strong [ref=e293]: Workspace/Project Context 注入
+                      - text: "：#3031 和 #3103 提到 workspace context 和 project context 会被注入到每个任务的 meta-skill 中，如果内容较长，会显著增加每任务的 token 开销。"
+                - generic [ref=e294]:
+                  - text: 现在让我尝试获取
+                  - code [ref=e295]: runtime_config.go
+                  - text: 的具体代码来确认 buildMetaSkillContent 的内容量。
+            - generic [ref=e299] [cursor=pointer]:
+              - generic [ref=e300]:
+                - img [ref=e301]
+                - generic [ref=e303]: 获取网页
+              - generic [ref=e307]:
+                - generic [ref=e308]: 1 个网页
+                - img [ref=e309]
+            - generic [ref=e312]:
+              - generic [ref=e313] [cursor=pointer]:
+                - generic [ref=e314]:
+                  - img [ref=e315]
+                  - generic [ref=e317]: 多轮对话上下文膨胀 token 消耗
+                - img [ref=e319]
+              - generic [ref=e324]:
+                - text: 现在我已经获取了
+                - code [ref=e325]: runtime_config.go
+                - text: 的完整代码，可以看到
+                - code [ref=e326]: buildMetaSkillContent
+                - text: 函数生成的内容非常庞大。让我继续搜索更多关于 token 消耗的具体问题，特别是关于多轮对话、session resume、以及 context window 膨胀的问题。
+            - generic [ref=e330] [cursor=pointer]:
+              - generic [ref=e331]:
+                - img [ref=e332]
+                - generic [ref=e334]: 搜索网页
+              - generic [ref=e336]: "multica session resume context window bloat multica context compaction token limit multica #1796 context length exceeded"
+              - generic [ref=e337]:
+                - generic [ref=e338]: 18 个结果
+                - img [ref=e339]
+            - generic [ref=e342]:
+              - generic [ref=e343] [cursor=pointer]:
+                - generic [ref=e344]:
+                  - img [ref=e345]
+                  - generic [ref=e347]: 工作区项目上下文注入与Token开销分析
+                - img [ref=e349]
+              - generic [ref=e353]:
+                - generic [ref=e354]: 现在我已经收集了大量关于 Multica 耗 token 原因的信息。让我整理一下所有发现，给用户一个全面的分析报告。
+                - generic [ref=e355]: 关键发现总结：
+                - list [ref=e356]:
+                  - listitem [ref=e357]:
+                    - strong [ref=e359]: Meta-Skill 注入膨胀（最主要原因）
+                    - list [ref=e360]:
+                      - listitem [ref=e361]:
+                        - generic [ref=e362]:
+                          - code [ref=e363]: buildMetaSkillContent()
+                          - text: 生成的 CLAUDE.md/AGENTS.md 内容极其庞大
+                      - listitem [ref=e364]:
+                        - generic [ref=e365]: 包含：Agent Identity、Requesting User、Workspace Context、Available Commands（大量 CLI 命令文档）、Codex-Specific 格式、Repositories、Project Context、Issue Metadata、Workflow（硬编码的 7-9 步流程）、Sub-issue Creation、Skills、Mentions、Attachments、Important 规则、Output 规则
+                      - listitem [ref=e366]:
+                        - generic [ref=e367]: 这个内容每个任务都会注入，即使是简单任务
+                  - listitem [ref=e368]:
+                    - strong [ref=e370]: 硬编码 Workflow 问题
+                    - list [ref=e371]:
+                      - listitem [ref=e372]:
+                        - generic [ref=e373]: 所有 agent 都注入相同的 workflow（checkout → implement → push → PR → status update）
+                      - listitem [ref=e374]:
+                        - generic [ref=e375]: 即使是 Architect（只做设计）也会被强制要求写代码
+                      - listitem [ref=e376]:
+                        - generic [ref=e377]: 无法被 Skills 或 Instructions 覆盖
+                  - listitem [ref=e378]:
+                    - strong [ref=e380]: Token 统计 Bug（已修复）
+                    - list [ref=e381]:
+                      - listitem [ref=e382]:
+                        - generic [ref=e383]: "#728：claude.go 之前只读取 assistant message 的 usage（永远是 0），daemon.go:1131 过滤掉零值"
+                      - listitem [ref=e384]:
+                        - generic [ref=e385]: 导致 token 使用数据无法正确收集和显示
+                  - listitem [ref=e386]:
+                    - strong [ref=e388]: Session Resume 导致上下文膨胀
+                    - list [ref=e389]:
+                      - listitem [ref=e390]:
+                        - generic [ref=e391]: Multica 支持 session resume（#9 Resumable Sessions）
+                      - listitem [ref=e392]:
+                        - generic [ref=e393]: 但缺乏 context compaction 机制
+                      - listitem [ref=e394]:
+                        - generic [ref=e395]: "#2038：缺乏 context window 利用率监控"
+                      - listitem [ref=e396]:
+                        - generic [ref=e397]: "#1796：agent 上下文长度超限导致任务执行失败"
+                  - listitem [ref=e398]:
+                    - strong [ref=e400]: Claude Code -p 模式的计费问题
+                    - list [ref=e401]:
+                      - listitem [ref=e402]:
+                        - generic [ref=e403]: "#2563：claude -p（headless 模式）从 2026年6月15日起将使用单独的 \"Agent SDK credit\" 池"
+                      - listitem [ref=e404]:
+                        - generic [ref=e405]: 不再覆盖 Pro/Max 订阅配额
+                  - listitem [ref=e406]:
+                    - strong [ref=e408]: OpenClaw 等 runtime 的重复注入
+                    - list [ref=e409]:
+                      - listitem [ref=e410]:
+                        - generic [ref=e411]: "#2353：OpenClaw 不读取 workdir 的 AGENTS.md，而是通过 --message inline 注入"
+                      - listitem [ref=e412]:
+                        - generic [ref=e413]: 可能导致 system prompt 被重复注入或注入失败
+                  - listitem [ref=e414]:
+                    - strong [ref=e416]: Workspace/Project Context 注入
+                    - list [ref=e417]:
+                      - listitem [ref=e418]:
+                        - generic [ref=e419]: "#3031：workspace context 被注入到每个任务的 meta-skill 中"
+                      - listitem [ref=e420]:
+                        - generic [ref=e421]: "#3103：project context 也被注入"
+                      - listitem [ref=e422]:
+                        - generic [ref=e423]: 如果内容较长，会显著增加每任务的 token 开销
+                  - listitem [ref=e424]:
+                    - strong [ref=e426]: Skill 系统的 Token 开销
+                    - list [ref=e427]:
+                      - listitem [ref=e428]:
+                        - generic [ref=e429]: 根据 Claude Skills 架构分析，skill 调用会注入 2 条消息
+                      - listitem [ref=e430]:
+                        - generic [ref=e431]: skill prompt 通常 500-5000 词，带来显著 token 开销
+                - generic [ref=e432]: 现在让我给用户一个结构化的分析报告。
+            - generic [ref=e436] [cursor=pointer]:
+              - generic [ref=e437]:
+                - img [ref=e438]
+                - generic [ref=e441]: 运行 Python 代码
+              - img [ref=e443]
+            - generic [ref=e446]:
+              - generic [ref=e447] [cursor=pointer]:
+                - generic [ref=e448]:
+                  - img [ref=e449]
+                  - generic [ref=e451]: 生成结构化报告说明重复注入问题
+                - img [ref=e453]
+              - generic [ref=e457]:
+                - generic [ref=e458]: 我已经收集了足够的信息来给用户一个全面的分析报告。让我整理所有发现，按照严重程度和可控性进行分类，并给出具体的优化建议。
+                - generic [ref=e459]: 主要发现：
+                - list [ref=e460]:
+                  - listitem [ref=e461]:
+                    - strong [ref=e463]: Meta-Skill 注入膨胀（根本原因）
+                    - list [ref=e464]:
+                      - listitem [ref=e465]:
+                        - generic [ref=e466]:
+                          - code [ref=e467]: buildMetaSkillContent()
+                          - text: 生成的内容非常庞大，包含大量固定模板
+                      - listitem [ref=e468]:
+                        - generic [ref=e469]: 每个任务都注入相同的全量内容，不管任务复杂度
+                      - listitem [ref=e470]:
+                        - generic [ref=e471]: 硬编码 Workflow 无法被 Skills 覆盖
+                  - listitem [ref=e472]:
+                    - strong [ref=e474]: Session 上下文累积（运行时原因）
+                    - list [ref=e475]:
+                      - listitem [ref=e476]:
+                        - generic [ref=e477]: 支持 session resume 但没有 compaction 机制
+                      - listitem [ref=e478]:
+                        - generic [ref=e479]: 多轮对话后工具结果累积
+                      - listitem [ref=e480]:
+                        - generic [ref=e481]: 缺乏 context window 监控
+                  - listitem [ref=e482]:
+                    - strong [ref=e484]: Token 统计问题（已修复）
+                    - list [ref=e485]:
+                      - listitem [ref=e486]:
+                        - generic [ref=e487]: "#728 的 bug 导致 token 使用数据无法正确显示"
+                      - listitem [ref=e488]:
+                        - generic [ref=e489]: 现已修复，但用户可能还在用旧版本
+                  - listitem [ref=e490]:
+                    - strong [ref=e492]: 计费模式变化（外部原因）
+                    - list [ref=e493]:
+                      - listitem [ref=e494]:
+                        - generic [ref=e495]: Claude Code -p 模式从 2026年6月15日起单独计费
+                      - listitem [ref=e496]:
+                        - generic [ref=e497]: 不再覆盖 Pro/Max 订阅
+                  - listitem [ref=e498]:
+                    - strong [ref=e500]: 重复/无效注入（实现问题）
+                    - list [ref=e501]:
+                      - listitem [ref=e502]:
+                        - generic [ref=e503]: OpenClaw 等 runtime 不读取文件，导致内容被重复注入或浪费
+                      - listitem [ref=e504]:
+                        - generic [ref=e505]: Workspace/Project Context 无条件注入
+                - generic [ref=e506]: 让我给用户一个结构化的报告。
+            - generic [ref=e510] [cursor=pointer]:
+              - generic [ref=e511]:
+                - img [ref=e512]
+                - generic [ref=e515]: 运行 Python 代码
+              - img [ref=e517]
+            - generic [ref=e520]:
+              - generic [ref=e521] [cursor=pointer]:
+                - generic [ref=e522]:
+                  - img [ref=e523]
+                  - generic [ref=e525]: 生成结构化问题根因报告
+                - img [ref=e527]
+              - generic [ref=e531]:
+                - generic [ref=e532]: 现在我已经有了足够的数据来给用户一个全面的分析报告。让我整理所有发现，按照严重程度和可控性进行分类。
+                - generic [ref=e533]: 关键发现总结：
+                - list [ref=e534]:
+                  - listitem [ref=e535]:
+                    - strong [ref=e537]: Meta-Skill 注入膨胀（最主要原因）
+                    - list [ref=e538]:
+                      - listitem [ref=e539]:
+                        - generic [ref=e540]:
+                          - code [ref=e541]: buildMetaSkillContent()
+                          - text: 生成的内容极其庞大（~3380+ tokens 固定开销）
+                      - listitem [ref=e542]:
+                        - generic [ref=e543]: 每个任务都注入全量内容，不管任务复杂度
+                      - listitem [ref=e544]:
+                        - generic [ref=e545]: 硬编码 Workflow 无法被 Skills 覆盖
+                      - listitem [ref=e546]:
+                        - generic [ref=e547]: Workspace/Project Context 无条件注入
+                  - listitem [ref=e548]:
+                    - strong [ref=e550]: Session 上下文累积（运行时原因）
+                    - list [ref=e551]:
+                      - listitem [ref=e552]:
+                        - generic [ref=e553]: 支持 session resume 但没有 compaction 机制
+                      - listitem [ref=e554]:
+                        - generic [ref=e555]: 多轮对话后工具结果累积
+                      - listitem [ref=e556]:
+                        - generic [ref=e557]: "#2038 缺乏 context window 监控"
+                      - listitem [ref=e558]:
+                        - generic [ref=e559]: "#1796 agent 上下文长度超限导致任务执行失败"
+                  - listitem [ref=e560]:
+                    - strong [ref=e562]: Token 统计 Bug（已修复）
+                    - list [ref=e563]:
+                      - listitem [ref=e564]:
+                        - generic [ref=e565]: "#728：claude.go 之前只读取 assistant message 的 usage（永远是 0）"
+                      - listitem [ref=e566]:
+                        - generic [ref=e567]: daemon.go:1131 过滤掉零值，导致无法正确统计
+                      - listitem [ref=e568]:
+                        - generic [ref=e569]: 现已修复，但用户可能还在用旧版本
+                  - listitem [ref=e570]:
+                    - strong [ref=e572]: 计费模式变化（外部原因）
+                    - list [ref=e573]:
+                      - listitem [ref=e574]:
+                        - generic [ref=e575]: "#2563：claude -p（headless 模式）从 2026年6月15日起单独计费"
+                      - listitem [ref=e576]:
+                        - generic [ref=e577]: 不再覆盖 Pro/Max 订阅
+                  - listitem [ref=e578]:
+                    - strong [ref=e580]: 重复/无效注入（实现问题）
+                    - list [ref=e581]:
+                      - listitem [ref=e582]:
+                        - generic [ref=e583]: "#2353：OpenClaw 等 runtime 不读取 workdir 的 AGENTS.md"
+                      - listitem [ref=e584]:
+                        - generic [ref=e585]: "#669 硬编码 Workflow 覆盖 agent Skills"
+                - generic [ref=e586]: 让我给用户一个结构化的报告，包含问题根因、代码层面的证据、以及优化建议。
+          - generic [ref=e588]:
+            - generic [ref=e589]:
+              - text: 基于对 Multica GitHub 仓库代码（
+              - code [ref=e590]: server/internal/daemon/execenv/runtime_config.go
+              - text: 、
+              - code [ref=e591]: server/pkg/agent/claude.go
+              - text: 等）和 issue 的深入分析，耗 token 的问题可以归纳为
+              - strong [ref=e592]: 5 个层面
+              - text: ，其中前两个是核心根因：
+            - separator [ref=e593]
+            - heading "一、Meta-Skill 注入膨胀（每任务固定开销 ~3,400–6,000+ tokens）" [level=2] [ref=e594]
+            - generic [ref=e595]:
+              - text: 这是
+              - strong [ref=e596]: 最隐蔽也最大头
+              - text: 的消耗来源。Multica 的 Daemon 在每个任务的 workdir 根目录注入
+              - code [ref=e597]: CLAUDE.md
+              - text: /
+              - code [ref=e598]: AGENTS.md
+              - text: ，内容由
+              - code [ref=e599]: buildMetaSkillContent()
+              - text: 硬编码生成
+              - link "Viblo" [ref=e601] [cursor=pointer]:
+                - /url: https://viblo.asia/p/multica-deep-dive-how-to-build-a-managed-agents-platform-y0VGwO8EVPA
+              - text: 。
+            - heading "注入内容的构成（基于 runtime_config.go 实际代码）" [level=3] [ref=e602]:
+              - text: 注入内容的构成（基于
+              - code [ref=e603]: runtime_config.go
+              - text: 实际代码）
+            - generic [ref=e604]:
+              - banner [ref=e605]:
+                - generic [ref=e606]:
+                  - generic [ref=e607]: 表格
+                  - img [ref=e609] [cursor=pointer]
+                  - img [ref=e613] [cursor=pointer]
+              - table [ref=e616]:
+                - rowgroup [ref=e617]:
+                  - row "模块 估算 Token 说明" [ref=e618]:
+                    - columnheader "模块" [ref=e619]
+                    - columnheader "估算 Token" [ref=e620]
+                    - columnheader "说明" [ref=e621]
+                - rowgroup [ref=e622]:
+                  - row "Available Commands ~750 大量 CLI 命令文档，包括 issue comment list 的复杂参数说明" [ref=e623]:
+                    - cell "Available Commands" [ref=e624]:
+                      - strong [ref=e625]: Available Commands
+                    - cell "~750" [ref=e626]
+                    - cell "大量 CLI 命令文档，包括 issue comment list 的复杂参数说明" [ref=e627]:
+                      - text: 大量 CLI 命令文档，包括
+                      - code [ref=e628]: issue comment list
+                      - text: 的复杂参数说明
+                  - row "Issue Metadata 语义 ~600 完整的 metadata 读写规范、推荐 key 列表、bar 规则" [ref=e629]:
+                    - cell "Issue Metadata 语义" [ref=e630]:
+                      - strong [ref=e631]: Issue Metadata 语义
+                    - cell "~600" [ref=e632]
+                    - cell "完整的 metadata 读写规范、推荐 key 列表、bar 规则" [ref=e633]
+                  - row "Workflow（硬编码） ~400–500 9 步固定流程：get → metadata → comment list → status in_progress → 工作 → comment add → status in_review" [ref=e634]:
+                    - cell "Workflow（硬编码）" [ref=e635]:
+                      - strong [ref=e636]: Workflow（硬编码）
+                    - cell "~400–500" [ref=e637]
+                    - cell "9 步固定流程：get → metadata → comment list → status in_progress → 工作 → comment add → status in_review" [ref=e638]
+                  - row "Mentions 规则 ~250 详细的 @mention 副作用说明" [ref=e639]:
+                    - cell "Mentions 规则" [ref=e640]:
+                      - strong [ref=e641]: Mentions 规则
+                    - cell "~250" [ref=e642]
+                    - cell "详细的 @mention 副作用说明" [ref=e643]
+                  - row "Agent Identity + User Profile 可变 Agent Instructions + Requesting User 描述" [ref=e644]:
+                    - cell "Agent Identity + User Profile" [ref=e645]:
+                      - strong [ref=e646]: Agent Identity + User Profile
+                    - cell "可变" [ref=e647]
+                    - cell "Agent Instructions + Requesting User 描述" [ref=e648]
+                  - 'row "Workspace/Project Context 可变 #3031/#3103 确认这些字段被无条件注入 Github" [ref=e649]':
+                    - cell "Workspace/Project Context" [ref=e650]:
+                      - strong [ref=e651]: Workspace/Project Context
+                    - cell "可变" [ref=e652]
+                    - cell "#3031/#3103 确认这些字段被无条件注入 Github" [ref=e653]:
+                      - text: "#3031/#3103 确认这些字段被无条件注入"
+                      - link "Github" [ref=e655] [cursor=pointer]:
+                        - /url: https://github.com/multica-ai/multica/issues/3031
+                  - row "Skills 列表、Attachments、Output 规则 ~300 其他固定模板" [ref=e656]:
+                    - cell "Skills 列表、Attachments、Output 规则" [ref=e657]:
+                      - strong [ref=e658]: Skills 列表、Attachments、Output 规则
+                    - cell "~300" [ref=e659]
+                    - cell "其他固定模板" [ref=e660]
+            - generic [ref=e661]:
+              - strong [ref=e662]: 保守估算
+              - text: ：即使没有任何自定义内容，每个任务启动时仅固定模板就注入
+              - strong [ref=e663]: ~3,380 tokens
+              - text: 。如果 Workspace Context、Project Context、Agent Instructions 较长，轻松突破
+              - strong [ref=e664]: 6,000 tokens
+              - link "Viblo" [ref=e666] [cursor=pointer]:
+                - /url: https://viblo.asia/p/multica-deep-dive-how-to-build-a-managed-agents-platform-y0VGwO8EVPA
+              - text: 。
+            - heading "关键问题" [level=3] [ref=e667]
+            - list [ref=e668]:
+              - listitem [ref=e669]:
+                - generic [ref=e670]:
+                  - strong [ref=e671]: 全量注入，不做裁剪
+                  - text: ：一个 "修复 typo" 的简单任务和一个 "设计系统架构" 的复杂任务，拿到的是同样厚度的 CLAUDE.md。
+              - listitem [ref=e672]:
+                - generic [ref=e673]:
+                  - strong [ref=e674]: 硬编码 Workflow 无法覆盖
+                  - text: ：
+                  - code [ref=e675]: buildMetaSkillContent()
+                  - text: 把 "checkout → implement → push → PR → in_review" 写死给所有 agent
+                  - link "Github" [ref=e677] [cursor=pointer]:
+                    - /url: https://github.com/multica-ai/multica/issues/669
+                  - text: 。即使你的 Architect agent 绑定了
+                  - code [ref=e678]: brainstorming
+                  - text: skill，Claude 仍会优先执行硬编码 workflow 去写代码。
+              - listitem [ref=e679]:
+                - generic [ref=e680]:
+                  - strong [ref=e681]: OpenClaw 等 runtime 的无效注入
+                  - text: ：#2353 证实 OpenClaw 不读取 workdir 的 AGENTS.md，而是靠
+                  - code [ref=e682]: "--message"
+                  - text: inline 注入。这意味着 workdir 里写的那份 AGENTS.md 是"死信"，token 白白浪费了
+                  - link "Github" [ref=e684] [cursor=pointer]:
+                    - /url: https://github.com/multica-ai/multica/issues/2353
+                  - text: 。
+            - separator [ref=e685]
+            - heading "二、Session Resume 导致上下文累积（运行时膨胀）" [level=2] [ref=e686]
+            - generic [ref=e687]:
+              - text: Multica 支持 session resume（同一 issue 多次评论触发时复用会话），但
+              - strong [ref=e688]: 缺乏 context compaction 机制
+              - link "Viblo" [ref=e690] [cursor=pointer]:
+                - /url: https://viblo.asia/p/multica-deep-dive-how-to-build-a-managed-agents-platform-y0VGwO8EVPA
+              - text: 。
+            - heading "累积路径" [level=3] [ref=e691]
+            - generic [ref=e692]:
+              - banner [ref=e693]:
+                - generic [ref=e694]:
+                  - generic [ref=e695]: plain
+                  - generic [ref=e696] [cursor=pointer]:
+                    - img [ref=e697]
+                    - generic [ref=e700]: 复制
+              - code [ref=e703]: "第 1 轮: Meta-Skill (3,400) + 任务执行 (工具调用结果) = 可能 10K+ 第 2 轮: 复用 Session，Meta-Skill 仍在 + 上一轮工具结果仍在 + 新评论 = 20K+ 第 3 轮: 继续累积..."
+            - heading "已知问题" [level=3] [ref=e704]
+            - list [ref=e705]:
+              - listitem [ref=e706]:
+                - generic [ref=e707]:
+                  - strong [ref=e708]: "#2038"
+                  - text: ：Multica 完全没有 context window 利用率监控。用户看不到 "当前 session 已用 68K/200K tokens"，也无法知道该手动重启
+                  - link "Github" [ref=e710] [cursor=pointer]:
+                    - /url: https://github.com/multica-ai/multica/issues/2038
+                  - text: 。
+              - listitem [ref=e711]:
+                - generic [ref=e712]:
+                  - strong [ref=e713]: "#1796"
+                  - text: ：Agent 上下文长度超限直接导致任务执行失败
+                  - link "Github" [ref=e715] [cursor=pointer]:
+                    - /url: https://github.com/multica-ai/multica/issues/2038
+                  - text: 。
+              - listitem [ref=e716]:
+                - generic [ref=e717]:
+                  - strong [ref=e718]: Claude Code 无自动 compaction
+                  - text: ：Anthropic 的
+                  - code [ref=e719]: tool_runner
+                  - text: 支持
+                  - code [ref=e720]: compaction_control
+                  - text: 参数来自动压缩历史，但 Multica 的 Daemon 调用的是
+                  - code [ref=e721]: claude -p
+                  - text: 原生 CLI，不走 SDK 的
+                  - code [ref=e722]: tool_runner
+                  - text: ，因此
+                  - strong [ref=e723]: 享受不到官方 compaction
+                  - link "Claude Docs" [ref=e725] [cursor=pointer]:
+                    - /url: https://platform.claude.com/cookbook/tool-use-automatic-context-compaction
+                  - text: 。
+            - generic [ref=e726]:
+              - text: 对比：OpenClaw 有内置的 auto-compaction（达到上下文限制时自动总结历史），Multica 目前没有等效机制
+              - link "OpenClaw" [ref=e728] [cursor=pointer]:
+                - /url: https://docs.openclaw.ai/concepts/compaction
+              - text: 。
+            - separator [ref=e729]
+            - heading "三、Token 统计 Bug（已修复，但需确认版本）" [level=2] [ref=e730]
+            - generic [ref=e731]:
+              - strong [ref=e732]: "#728"
+              - text: ：
+              - code [ref=e733]: server/pkg/agent/claude.go
+              - text: 之前只从
+              - code [ref=e734]: assistant
+              - text: message 读取 usage，但 Claude Code 的 stream-json 模式下
+              - code [ref=e735]: assistant
+              - text: 的 usage 永远是
+              - code [ref=e736]: "{input_tokens: 0, output_tokens: 0}"
+              - text: 。真实的 usage 在
+              - code [ref=e737]: result
+              - text: message 的
+              - code [ref=e738]: modelUsage
+              - text: 字段里。由于 daemon.go:1131 过滤掉零值 usage，导致
+              - strong [ref=e739]: 所有 token 数据都是空的
+              - text: ，UI 上看起来 "没耗 token"，实际上在疯狂消耗
+              - link "Github" [ref=e741] [cursor=pointer]:
+                - /url: https://github.com/multica-ai/multica/issues/728
+              - text: 。
+            - generic [ref=e742]:
+              - strong [ref=e743]: 状态
+              - text: "：该 bug 已在 #728 修复，现在"
+              - code [ref=e744]: claudeResultUsage()
+              - text: 会正确提取
+              - code [ref=e745]: modelUsage
+              - text: 。但如果你用的是 2026年4月11日之前的版本，token 显示就是假的。
+            - separator [ref=e746]
+            - heading "四、Claude Code -p 模式的计费模式变化（外部因素）" [level=2] [ref=e747]:
+              - text: 四、Claude Code
+              - code [ref=e748]: "-p"
+              - text: 模式的计费模式变化（外部因素）
+            - generic [ref=e749]:
+              - strong [ref=e750]: "#2563"
+              - text: ：Multica 的 Daemon 强制使用
+              - code [ref=e751]: claude -p
+              - text: （headless 模式）运行所有任务。Anthropic 宣布从
+              - strong [ref=e752]: 2026年6月15日
+              - text: 起，
+              - code [ref=e753]: claude -p
+              - text: 和 Agent SDK 的消耗将走单独的
+              - strong [ref=e754]: "\"Agent SDK credit\" 池"
+              - text: ，不再计入用户的 Pro/Max 订阅配额
+              - link "Github" [ref=e756] [cursor=pointer]:
+                - /url: https://github.com/multica-ai/multica/issues/2563
+              - text: 。
+            - generic [ref=e757]: 这意味着：
+            - list [ref=e758]:
+              - listitem [ref=e759]:
+                - generic [ref=e760]:
+                  - text: 以前你买 Claude Pro 觉得 "无限量"，现在 Multica 跑的任务
+                  - strong [ref=e761]: 全部额外收费
+                  - text: 。
+              - listitem [ref=e762]:
+                - generic [ref=e763]:
+                  - text: 一个 Max 订阅者曾在 2 天内被
+                  - code [ref=e764]: "-p"
+                  - text: 模式账单刷到 $1,800+。
+            - separator [ref=e765]
+            - heading "五、Skill 调用本身的 Token 开销" [level=2] [ref=e766]
+            - generic [ref=e767]:
+              - text: 如果给 agent 绑定了 Skills，Claude Skills 的架构决定了每次 skill 调用会注入
+              - strong [ref=e768]: 2 条消息
+              - text: （metadata + skill prompt），skill prompt 通常
+              - strong [ref=e769]: 500–5,000 词
+              - text: ，带来显著的 token 开销
+              - link "leehanchung.github.io" [ref=e771] [cursor=pointer]:
+                - /url: https://leehanchung.github.io/blogs/2025/10/26/claude-skills-deep-dive/
+              - text: 。
+            - generic [ref=e772]:
+              - text: Multica 的
+              - code [ref=e773]: buildMetaSkillContent()
+              - text: 最后会列出所有可用 skills，这部分虽然只列名称，但如果 skills 数量多，也会增加上下文负担。
+            - separator [ref=e774]
+            - heading "优化建议（按优先级）" [level=2] [ref=e775]
+            - generic [ref=e776]:
+              - banner [ref=e777]:
+                - generic [ref=e778]:
+                  - generic [ref=e779]: 表格
+                  - img [ref=e781] [cursor=pointer]
+                  - img [ref=e785] [cursor=pointer]
+              - table [ref=e788]:
+                - rowgroup [ref=e789]:
+                  - row "优先级 措施 预期效果 难度" [ref=e790]:
+                    - columnheader "优先级" [ref=e791]
+                    - columnheader "措施" [ref=e792]
+                    - columnheader "预期效果" [ref=e793]
+                    - columnheader "难度" [ref=e794]
+                - rowgroup [ref=e795]:
+                  - row "P0 精简 Workspace/Project Context 如果当前填了长篇文档，直接减少 1,000–3,000 tokens trivial" [ref=e796]:
+                    - cell "P0" [ref=e797]:
+                      - strong [ref=e798]: P0
+                    - cell "精简 Workspace/Project Context" [ref=e799]:
+                      - strong [ref=e800]: 精简 Workspace/Project Context
+                    - cell "如果当前填了长篇文档，直接减少 1,000–3,000 tokens" [ref=e801]
+                    - cell "trivial" [ref=e802]
+                  - row "P0 缩短 Agent Instructions 避免在 Instructions 里写长篇小说 trivial" [ref=e803]:
+                    - cell "P0" [ref=e804]:
+                      - strong [ref=e805]: P0
+                    - cell "缩短 Agent Instructions" [ref=e806]:
+                      - strong [ref=e807]: 缩短 Agent Instructions
+                    - cell "避免在 Instructions 里写长篇小说" [ref=e808]
+                    - cell "trivial" [ref=e809]
+                  - 'row "P1 升级到最新版（确认 #728 修复） 至少能看到真实的 token 消耗数字 简单" [ref=e810]':
+                    - cell "P1" [ref=e811]:
+                      - strong [ref=e812]: P1
+                    - 'cell "升级到最新版（确认 #728 修复）" [ref=e813]':
+                      - strong [ref=e814]: 升级到最新版
+                      - text: "（确认 #728 修复）"
+                    - cell "至少能看到真实的 token 消耗数字" [ref=e815]
+                    - cell "简单" [ref=e816]
+                  - row "P1 避免不必要的 Skill 绑定 每个 skill 调用都是额外注入 简单" [ref=e817]:
+                    - cell "P1" [ref=e818]:
+                      - strong [ref=e819]: P1
+                    - cell "避免不必要的 Skill 绑定" [ref=e820]:
+                      - strong [ref=e821]: 避免不必要的 Skill 绑定
+                    - cell "每个 skill 调用都是额外注入" [ref=e822]
+                    - cell "简单" [ref=e823]
+                  - row "P2 监控 Issue 评论长度 multica issue comment list 默认返回全部（上限 2000 条），长 issue 的评论历史会被 agent 读入上下文 中等" [ref=e824]:
+                    - cell "P2" [ref=e825]:
+                      - strong [ref=e826]: P2
+                    - cell "监控 Issue 评论长度" [ref=e827]:
+                      - strong [ref=e828]: 监控 Issue 评论长度
+                    - cell "multica issue comment list 默认返回全部（上限 2000 条），长 issue 的评论历史会被 agent 读入上下文" [ref=e829]:
+                      - code [ref=e830]: multica issue comment list
+                      - text: 默认返回全部（上限 2000 条），长 issue 的评论历史会被 agent 读入上下文
+                    - cell "中等" [ref=e831]
+                  - row "P2 定期手动重启 Session 对长生命周期 issue，在 UI 里找到 session ID 并强制新 session，避免 resume 累积 中等" [ref=e832]:
+                    - cell "P2" [ref=e833]:
+                      - strong [ref=e834]: P2
+                    - cell "定期手动重启 Session" [ref=e835]:
+                      - strong [ref=e836]: 定期手动重启 Session
+                    - cell "对长生命周期 issue，在 UI 里找到 session ID 并强制新 session，避免 resume 累积" [ref=e837]
+                    - cell "中等" [ref=e838]
+                  - 'row "P3 等待/贡献官方优化 关注 #669（硬编码 workflow）、#2038（context window 监控）、#2353（OpenClaw 重复注入） 长期" [ref=e839]':
+                    - cell "P3" [ref=e840]:
+                      - strong [ref=e841]: P3
+                    - cell "等待/贡献官方优化" [ref=e842]:
+                      - strong [ref=e843]: 等待/贡献官方优化
+                    - 'cell "关注 #669（硬编码 workflow）、#2038（context window 监控）、#2353（OpenClaw 重复注入）" [ref=e844]'
+                    - cell "长期" [ref=e845]
+            - separator [ref=e846]
+            - heading "一句话总结" [level=2] [ref=e847]
+            - generic [ref=e848]:
+              - text: Multica 耗 token 的核心原因是：
+              - strong [ref=e849]: 每个任务启动时硬塞了一份 ~3,400+ tokens 的"操作手册"（CLAUDE.md），且 session resume 时不做上下文压缩，导致多轮任务后上下文像滚雪球一样膨胀。
+              - text: 加上 Claude Code
+              - code [ref=e850]: "-p"
+              - text: 模式即将脱离订阅配额单独计费，体感上就是"token 烧得飞快"。
+        - generic [ref=e855]: 有没有更好的 agent 协作框架推荐呢
+        - generic [ref=e860]: 能否修改Multica框架呢
+        - generic [ref=e867]:
+          - generic [ref=e870]:
+            - generic [ref=e871] [cursor=pointer]:
+              - generic [ref=e872]:
+                - img [ref=e873]
+                - generic [ref=e875]: 五痛点代码修改方案概览
+              - img [ref=e877]
+            - generic [ref=e881]:
+              - generic [ref=e882]: 用户问能否修改 Multica 框架。这是一个关于开源项目定制开发的问题。用户之前已经深入分析了 Multica 的 token 消耗问题（meta-skill 注入膨胀、session resume 无 compaction、硬编码 workflow 等），现在想知道是否可以对 Multica 本身进行修改来优化。
+              - generic [ref=e883]: 我需要：
+              - list [ref=e884]:
+                - listitem [ref=e885]:
+                  - generic [ref=e886]: 确认 Multica 是开源的（MIT 协议）
+                - listitem [ref=e887]:
+                  - generic [ref=e888]: 基于之前对代码的分析，给出具体的修改方向和代码级建议
+                - listitem [ref=e889]:
+                  - generic [ref=e890]: 评估修改的可行性和工作量
+                - listitem [ref=e891]:
+                  - generic [ref=e892]: 给出具体的文件路径和修改点
+              - generic [ref=e893]: 从之前的分析中，我们已经看到了关键代码文件：
+              - list [ref=e894]:
+                - listitem [ref=e895]:
+                  - generic [ref=e896]:
+                    - code [ref=e897]: server/internal/daemon/execenv/runtime_config.go
+                    - text: "- buildMetaSkillContent 函数，硬编码的 CLAUDE.md/AGENTS.md 注入"
+                - listitem [ref=e898]:
+                  - generic [ref=e899]:
+                    - code [ref=e900]: server/pkg/agent/claude.go
+                    - text: "- Claude backend 执行逻辑，session resume，token usage 收集"
+                - listitem [ref=e901]:
+                  - generic [ref=e902]:
+                    - code [ref=e903]: server/pkg/agent/daemon.go
+                    - text: "- daemon 主逻辑，token filter 等"
+              - generic [ref=e904]: 修改方向应该围绕之前识别的 5 个痛点：
+              - list [ref=e905]:
+                - listitem [ref=e906]:
+                  - generic [ref=e907]: Meta-Skill 注入膨胀 → 精简/条件化注入
+                - listitem [ref=e908]:
+                  - generic [ref=e909]: Session Resume 无 compaction → 添加 context 监控和重启机制
+                - listitem [ref=e910]:
+                  - generic [ref=e911]: 硬编码 Workflow → 支持自定义 workflow / skill 覆盖
+                - listitem [ref=e912]:
+                  - generic [ref=e913]: Token 统计 → 已修复，但可优化
+                - listitem [ref=e914]:
+                  - generic [ref=e915]: MCP 透传 bug → 修复 --strict-mcp-config 问题
+              - generic [ref=e916]: 我需要给出具体的修改方案，包括：
+              - list [ref=e917]:
+                - listitem [ref=e918]:
+                  - generic [ref=e919]: 哪些文件改什么
+                - listitem [ref=e920]:
+                  - generic [ref=e921]: 大概的代码思路
+                - listitem [ref=e922]:
+                  - generic [ref=e923]: 工作量评估
+                - listitem [ref=e924]:
+                  - generic [ref=e925]: 是否值得投入
+              - generic [ref=e926]: 同时要考虑用户的背景：AI 模型训练、Python、文档解析、半导体设备研发。用户有技术能力做这种修改。
+              - generic [ref=e927]: 让我组织一个结构化的回答。
+          - generic [ref=e929]:
+            - generic [ref=e930]:
+              - text: 完全可以。Multica 是
+              - strong [ref=e931]: MIT 开源协议
+              - text: ，代码在
+              - link "multica-ai/multica" [ref=e932] [cursor=pointer]:
+                - /url: https://github.com/multica-ai/multica
+              - text: 完全开放。基于你之前对 token 消耗问题的深度分析，修改方向非常明确，而且
+              - strong [ref=e933]: 工作量可控
+              - text: ——核心修改集中在 3-4 个 Go 文件里。
+            - separator [ref=e934]
+            - heading "修改可行性评估" [level=2] [ref=e935]
+            - generic [ref=e936]:
+              - banner [ref=e937]:
+                - generic [ref=e938]:
+                  - generic [ref=e939]: 表格
+                  - img [ref=e941] [cursor=pointer]
+                  - img [ref=e945] [cursor=pointer]
+              - table [ref=e948]:
+                - rowgroup [ref=e949]:
+                  - row "修改目标 涉及文件 难度 预期效果" [ref=e950]:
+                    - columnheader "修改目标" [ref=e951]
+                    - columnheader "涉及文件" [ref=e952]
+                    - columnheader "难度" [ref=e953]
+                    - columnheader "预期效果" [ref=e954]
+                - rowgroup [ref=e955]:
+                  - row "条件化 Meta-Skill 注入 runtime_config.go ⭐⭐ 中等 每任务减少 1,500–4,000 tokens" [ref=e956]:
+                    - cell "条件化 Meta-Skill 注入" [ref=e957]:
+                      - strong [ref=e958]: 条件化 Meta-Skill 注入
+                    - cell "runtime_config.go" [ref=e959]:
+                      - code [ref=e960]: runtime_config.go
+                    - cell "⭐⭐ 中等" [ref=e961]
+                    - cell "每任务减少 1,500–4,000 tokens" [ref=e962]:
+                      - text: 每任务减少
+                      - strong [ref=e963]: 1,500–4,000 tokens
+                  - row "Session 上下文监控 + 自动重启 claude.go + daemon.go ⭐⭐⭐ 较高 彻底解决 context 累积问题" [ref=e964]:
+                    - cell "Session 上下文监控 + 自动重启" [ref=e965]:
+                      - strong [ref=e966]: Session 上下文监控 + 自动重启
+                    - cell "claude.go + daemon.go" [ref=e967]:
+                      - code [ref=e968]: claude.go
+                      - text: +
+                      - code [ref=e969]: daemon.go
+                    - cell "⭐⭐⭐ 较高" [ref=e970]
+                    - cell "彻底解决 context 累积问题" [ref=e971]
+                  - row "硬编码 Workflow 可被 Skill 覆盖 runtime_config.go ⭐⭐ 中等 Agent 优先执行自定义 skill" [ref=e972]:
+                    - cell "硬编码 Workflow 可被 Skill 覆盖" [ref=e973]:
+                      - strong [ref=e974]: 硬编码 Workflow 可被 Skill 覆盖
+                    - cell "runtime_config.go" [ref=e975]:
+                      - code [ref=e976]: runtime_config.go
+                    - cell "⭐⭐ 中等" [ref=e977]
+                    - cell "Agent 优先执行自定义 skill" [ref=e978]
+                  - row "MCP 透传修复 claude.go ⭐ 简单 解锁 CodeGraph 等 MCP 工具" [ref=e979]:
+                    - cell "MCP 透传修复" [ref=e980]:
+                      - strong [ref=e981]: MCP 透传修复
+                    - cell "claude.go" [ref=e982]:
+                      - code [ref=e983]: claude.go
+                    - cell "⭐ 简单" [ref=e984]
+                    - cell "解锁 CodeGraph 等 MCP 工具" [ref=e985]
+                  - row "Token 使用可视化 前端 + API ⭐⭐⭐ 较高 需要前后端联动" [ref=e986]:
+                    - cell "Token 使用可视化" [ref=e987]:
+                      - strong [ref=e988]: Token 使用可视化
+                    - cell "前端 + API" [ref=e989]
+                    - cell "⭐⭐⭐ 较高" [ref=e990]
+                    - cell "需要前后端联动" [ref=e991]
+            - separator [ref=e992]
+            - heading "具体修改方案" [level=2] [ref=e993]
+            - heading "1. 精简 Meta-Skill 注入（最大收益，最快见效）" [level=3] [ref=e994]
+            - generic [ref=e995]:
+              - strong [ref=e996]: 目标
+              - text: ：让
+              - code [ref=e997]: buildMetaSkillContent()
+              - text: 不再"一刀切"地注入全部内容。
+            - generic [ref=e998]:
+              - strong [ref=e999]: 文件
+              - text: ：
+              - code [ref=e1000]: server/internal/daemon/execenv/runtime_config.go
+            - generic [ref=e1001]:
+              - strong [ref=e1002]: 修改思路
+              - text: ：
+            - generic [ref=e1003]:
+              - text: 在
+              - code [ref=e1004]: TaskContextForEnv
+              - text: 结构体里增加一个
+              - code [ref=e1005]: BriefMode
+              - text: 字段，支持
+              - code [ref=e1006]: full
+              - text: /
+              - code [ref=e1007]: compact
+              - text: /
+              - code [ref=e1008]: minimal
+              - text: 三档：
+            - generic [ref=e1009]:
+              - banner [ref=e1010]:
+                - generic [ref=e1011]:
+                  - generic [ref=e1012]: go
+                  - generic [ref=e1013] [cursor=pointer]:
+                    - img [ref=e1014]
+                    - generic [ref=e1017]: 复制
+              - code [ref=e1020]: // 在 TaskContextForEnv 中新增 BriefMode string // "full" | "compact" | "minimal"
+            - generic [ref=e1021]:
+              - text: 然后在
+              - code [ref=e1022]: buildMetaSkillContent()
+              - text: 里加条件分支：
+            - generic [ref=e1023]:
+              - banner [ref=e1024]:
+                - generic [ref=e1025]:
+                  - generic [ref=e1026]: go
+                  - generic [ref=e1027] [cursor=pointer]:
+                    - img [ref=e1028]
+                    - generic [ref=e1031]: 复制
+              - code [ref=e1034]: "// 当前代码是无条件注入全部内容 // 修改后：根据任务类型和 agent 配置选择注入范围 if ctx.BriefMode == \"minimal\" { // 最小模式：只注入身份 + 核心命令（issue get / comment add / status） // 去掉 Issue Metadata 语义、Mentions 规则、Attachments 等 // 预计减少 ~2,000 tokens } if ctx.BriefMode == \"compact\" { // 精简模式：保留核心工作流，但去掉详细的长篇说明 // 例如：Issue Metadata 部分从 ~600 tokens 压缩到 ~100 tokens }"
+            - generic [ref=e1035]:
+              - strong [ref=e1036]: 更激进的方案
+              - text: （推荐）：
+            - generic [ref=e1037]:
+              - text: 把
+              - code [ref=e1038]: buildMetaSkillContent()
+              - text: 拆成
+              - strong [ref=e1039]: 模板系统
+              - text: ，让 Agent 配置里可以指定
+              - code [ref=e1040]: brief_template
+              - text: ，而不是硬编码：
+            - generic [ref=e1041]:
+              - banner [ref=e1042]:
+                - generic [ref=e1043]:
+                  - generic [ref=e1044]: go
+                  - generic [ref=e1045] [cursor=pointer]:
+                    - img [ref=e1046]
+                    - generic [ref=e1049]: 复制
+              - code [ref=e1052]: "// Agent 配置新增字段 type AgentConfig struct { // ... BriefTemplate string // 指向一个自定义 markdown 模板文件 }"
+            - generic [ref=e1053]: 这样你可以为不同角色的 agent 写不同的 brief：
+            - list [ref=e1054]:
+              - listitem [ref=e1055]:
+                - generic [ref=e1056]:
+                  - strong [ref=e1057]: Architect agent
+                  - text: ：只注入 "You are an architect. Use
+                  - code [ref=e1058]: multica issue comment add
+                  - text: to post designs."
+              - listitem [ref=e1059]:
+                - generic [ref=e1060]:
+                  - strong [ref=e1061]: Coder agent
+                  - text: ：注入完整 workflow
+              - listitem [ref=e1062]:
+                - generic [ref=e1063]:
+                  - strong [ref=e1064]: Review agent
+                  - text: ：只注入 "Read PR diff. Post review comment."
+            - generic [ref=e1065]:
+              - strong [ref=e1066]: 预期收益
+              - text: ：一个 Architect agent 的任务，token 注入从 ~5,000 降到 ~500，
+              - strong [ref=e1067]: 减少 90%
+              - text: 。
+            - separator [ref=e1068]
+            - heading "2. 修复 MCP 透传 Bug（解锁 CodeGraph 配合）" [level=3] [ref=e1069]
+            - generic [ref=e1070]:
+              - strong [ref=e1071]: 目标
+              - text: ：解决之前分析的
+              - code [ref=e1072]: "--strict-mcp-config"
+              - text: 剥离用户 MCP 的问题。
+            - generic [ref=e1073]:
+              - strong [ref=e1074]: 文件
+              - text: ：
+              - code [ref=e1075]: server/pkg/agent/claude.go
+              - text: →
+              - code [ref=e1076]: buildClaudeArgs()
+            - generic [ref=e1077]:
+              - strong [ref=e1078]: 当前代码
+              - text: （第 260 行附近）：
+            - generic [ref=e1079]:
+              - banner [ref=e1080]:
+                - generic [ref=e1081]:
+                  - generic [ref=e1082]: go
+                  - generic [ref=e1083] [cursor=pointer]:
+                    - img [ref=e1084]
+                    - generic [ref=e1087]: 复制
+              - code [ref=e1090]: "args := []string{ \"-p\", \"--output-format\", \"stream-json\", \"--input-format\", \"stream-json\", \"--verbose\", \"--strict-mcp-config\", // ← 这就是罪魁祸首 \"--permission-mode\", \"bypassPermissions\", // ... }"
+            - generic [ref=e1091]:
+              - strong [ref=e1092]: 修改方案 A（保守）
+              - text: ：把
+              - code [ref=e1093]: "--strict-mcp-config"
+              - text: 改为
+              - strong [ref=e1094]: 有条件注入
+              - text: ：
+            - generic [ref=e1095]:
+              - banner [ref=e1096]:
+                - generic [ref=e1097]:
+                  - generic [ref=e1098]: go
+                  - generic [ref=e1099] [cursor=pointer]:
+                    - img [ref=e1100]
+                    - generic [ref=e1103]: 复制
+              - code [ref=e1106]: "if len(opts.McpConfig) > 0 { // 当 daemon 显式传了 MCP 配置时，用 --mcp-config + --strict-mcp-config args = append(args, \"--mcp-config\", mcpConfigPath) args = append(args, \"--strict-mcp-config\") } else { // 当没有显式 MCP 配置时，去掉 --strict-mcp-config // 让 Claude Code 继承用户本地的 ~/.claude/mcp-config.json }"
+            - generic [ref=e1107]:
+              - strong [ref=e1108]: 修改方案 B（激进，配合 CodeGraph）
+              - text: ：
+            - generic [ref=e1109]:
+              - text: 在
+              - code [ref=e1110]: ExecOptions
+              - text: 里增加
+              - code [ref=e1111]: McpConfig
+              - text: 的合并逻辑，允许 agent 配置 + 用户全局配置合并：
+            - generic [ref=e1112]:
+              - banner [ref=e1113]:
+                - generic [ref=e1114]:
+                  - generic [ref=e1115]: go
+                  - generic [ref=e1116] [cursor=pointer]:
+                    - img [ref=e1117]
+                    - generic [ref=e1120]: 复制
+              - code [ref=e1123]: "// 在 daemon.go 或 claude.go 中 func mergeMcpConfig(agentConfig, userGlobal []byte) []byte { // 把 agent 特定的 MCP（如 CodeGraph）和用户全局 MCP 合并 // 生成一个临时 merged config 传给 --mcp-config }"
+            - generic [ref=e1124]:
+              - strong [ref=e1125]: 预期收益
+              - text: ：CodeGraph 的
+              - code [ref=e1126]: codegraph_search
+              - text: 工具可以直接被 Multica 派发的 Claude Code 调用，减少
+              - strong [ref=e1127]: 70% 工具调用、59% token 消耗
+              - text: （这是 CodeGraph 官方数据）。
+            - separator [ref=e1128]
+            - heading "3. Session 上下文监控 + 自动 Compaction" [level=3] [ref=e1129]
+            - generic [ref=e1130]:
+              - strong [ref=e1131]: 目标
+              - text: "：解决 #2038 / #1796 的 context window 超限问题。"
+            - generic [ref=e1132]:
+              - strong [ref=e1133]: 文件
+              - text: ：
+              - code [ref=e1134]: server/pkg/agent/claude.go
+              - text: +
+              - code [ref=e1135]: server/pkg/agent/daemon.go
+            - generic [ref=e1136]:
+              - strong [ref=e1137]: 当前问题
+              - text: ：
+            - list [ref=e1138]:
+              - listitem [ref=e1139]:
+                - generic [ref=e1140]:
+                  - text: Claude Code 的 stream-json 会返回
+                  - code [ref=e1141]: modelUsage
+                  - text: ，但 Multica 只收集，
+                  - strong [ref=e1142]: 不做阈值判断
+              - listitem [ref=e1143]:
+                - generic [ref=e1144]: Session resume 时，旧的 tool results、thinking blocks 全部累积
+            - generic [ref=e1145]:
+              - strong [ref=e1146]: 修改思路
+              - text: ：
+            - generic [ref=e1147]:
+              - strong [ref=e1148]: 步骤 A
+              - text: ：在
+              - code [ref=e1149]: claude.go
+              - text: 的
+              - code [ref=e1150]: Execute()
+              - text: 里，每次
+              - code [ref=e1151]: result
+              - text: message 到达时，累加 token 并判断阈值：
+            - generic [ref=e1152]:
+              - banner [ref=e1153]:
+                - generic [ref=e1154]:
+                  - generic [ref=e1155]: go
+                  - generic [ref=e1156] [cursor=pointer]:
+                    - img [ref=e1157]
+                    - generic [ref=e1160]: 复制
+              - code [ref=e1163]: "// 在 result case 里增加 case \"result\": // ... 现有代码 ... if resultUsage := claudeResultUsage(msg, opts.Model); len(resultUsage) > 0 { usage = resultUsage // 新增：context window 监控 for model, u := range usage { total := u.InputTokens + u.OutputTokens + u.CacheReadTokens + u.CacheWriteTokens // 假设 Claude 3.5 Sonnet 200K 上限 if total > 160000 { // 80% 阈值 // 发送警告到 msgCh，让上层 daemon 知道 trySend(msgCh, Message{ Type: MessageStatus, Status: \"context_warning\", Content: fmt.Sprintf(\"Context usage: %d / 200000 (%.0f%%)\", total, float64(total)/200000*100), }) } } }"
+            - generic [ref=e1164]:
+              - strong [ref=e1165]: 步骤 B
+              - text: ：在
+              - code [ref=e1166]: daemon.go
+              - text: 里（或 task scheduler 里），监听
+              - code [ref=e1167]: context_warning
+              - text: 状态，触发
+              - strong [ref=e1168]: session 重启
+              - text: ：
+            - generic [ref=e1169]:
+              - banner [ref=e1170]:
+                - generic [ref=e1171]:
+                  - generic [ref=e1172]: go
+                  - generic [ref=e1173] [cursor=pointer]:
+                    - img [ref=e1174]
+                    - generic [ref=e1177]: 复制
+              - code [ref=e1180]: "// 伪代码，在 daemon 的任务循环中 if msg.Status == \"context_warning\" { // 1. 让当前 session 优雅退出（发送 compaction 请求或保存 checkpoint） // 2. 用新 session ID 重新 dispatch 任务 // 3. 在 issue comment 里自动发一条：\"Context window exceeded, starting fresh session...\" }"
+            - generic [ref=e1181]:
+              - strong [ref=e1182]: 更优雅的方案
+              - text: （需要改 Claude Code CLI 交互）：
+            - generic [ref=e1183]:
+              - text: 利用 Claude Code 的
+              - code [ref=e1184]: "--resume"
+              - text: 参数，但在 resume 前插入一个
+              - strong [ref=e1185]: compaction prompt
+              - text: ：
+            - generic [ref=e1186]:
+              - banner [ref=e1187]:
+                - generic [ref=e1188]:
+                  - generic [ref=e1189]: go
+                  - generic [ref=e1190] [cursor=pointer]:
+                    - img [ref=e1191]
+                    - generic [ref=e1194]: 复制
+              - code [ref=e1197]: "// 在 daemon 发起新一轮执行前 if opts.ResumeSessionID != \"\" && contextUsage > threshold { // 先启动一个 compaction 任务：让 Claude 总结当前 session 的关键结论 // 然后丢弃 resume，用 compaction summary 作为新 session 的 system prompt opts.ResumeSessionID = \"\" // 放弃 resume opts.SystemPrompt = compactionSummary // 注入压缩后的上下文 }"
+            - generic [ref=e1198]:
+              - strong [ref=e1199]: 预期收益
+              - text: ：长生命周期 issue（如持续数天的复杂任务）的 token 消耗从线性增长变为
+              - strong [ref=e1200]: 常数级
+              - text: 。
+            - separator [ref=e1201]
+            - heading "4. 硬编码 Workflow 可被 Skill 覆盖" [level=3] [ref=e1202]
+            - generic [ref=e1203]:
+              - strong [ref=e1204]: 目标
+              - text: "：解决 #669 的问题——自定义 skill 被硬编码 workflow 压制。"
+            - generic [ref=e1205]:
+              - strong [ref=e1206]: 文件
+              - text: ：
+              - code [ref=e1207]: server/internal/daemon/execenv/runtime_config.go
+              - text: →
+              - code [ref=e1208]: buildMetaSkillContent()
+            - generic [ref=e1209]:
+              - strong [ref=e1210]: 当前代码
+              - text: （ Workflow 部分）：
+            - generic [ref=e1211]:
+              - banner [ref=e1212]:
+                - generic [ref=e1213]:
+                  - generic [ref=e1214]: go
+                  - generic [ref=e1215] [cursor=pointer]:
+                    - img [ref=e1216]
+                    - generic [ref=e1219]: 复制
+              - code [ref=e1222]: "} else { // Assignment-triggered: defer to agent Skills for workflow specifics. b.WriteString(\"You are responsible for managing the issue status throughout your work.\\n\\n\") fmt.Fprintf(&b, \"1. Run `multica issue get %s --output json`...\\n\", ctx.IssueID) // ... 9 步硬编码流程 }"
+            - generic [ref=e1223]:
+              - strong [ref=e1224]: 修改方案
+              - text: ：在注入 workflow 前，检查 agent 是否有自定义 skill，如果有，
+              - strong [ref=e1225]: 降级硬编码 workflow 为"参考"而非"必须"
+              - text: ：
+            - generic [ref=e1226]:
+              - banner [ref=e1227]:
+                - generic [ref=e1228]:
+                  - generic [ref=e1229]: go
+                  - generic [ref=e1230] [cursor=pointer]:
+                    - img [ref=e1231]
+                    - generic [ref=e1234]: 复制
+              - code [ref=e1237]: "hasCustomWorkflowSkill := false for _, skill := range ctx.AgentSkills { if skill.Name == \"custom-workflow\" || skill.Name == \"architect-brainstorm\" { hasCustomWorkflowSkill = true break } } if hasCustomWorkflowSkill { b.WriteString(\"## Workflow\\n\\n\") b.WriteString(\"You have custom skills installed that define your workflow. \") b.WriteString(\"Follow your skills' instructions as the primary guide. \") b.WriteString(\"The following is a fallback reference only if your skills do not cover a specific step:\\n\\n\") // 把原来的 9 步 workflow 放在这里，但标记为 fallback b.WriteString(\"<details><summary>Fallback workflow (click to expand)</summary>\\n\\n\") // ... 原 workflow 内容 ... b.WriteString(\"</details>\\n\\n\") } else { // 保持原来的硬编码 workflow（给没有自定义 skill 的 agent） // ... 原代码 ... }"
+            - generic [ref=e1238]:
+              - strong [ref=e1239]: 预期收益
+              - text: ：你的 Architect agent 绑定
+              - code [ref=e1240]: brainstorming
+              - text: skill 后，不会再被强制去执行
+              - code [ref=e1241]: multica repo checkout
+              - text: 和写代码。
+            - separator [ref=e1242]
+            - heading "5. 前端 Token 可视化（可选，锦上添花）" [level=3] [ref=e1243]
+            - generic [ref=e1244]:
+              - strong [ref=e1245]: 目标
+              - text: "：实现 #2038 请求的 context window 利用率显示。"
+            - generic [ref=e1246]:
+              - strong [ref=e1247]: 文件
+              - text: ：
+            - list [ref=e1248]:
+              - listitem [ref=e1249]:
+                - generic [ref=e1250]:
+                  - text: 后端：
+                  - code [ref=e1251]: server/pkg/agent/daemon.go
+                  - text: （增加 session-level token 上报 API）
+              - listitem [ref=e1252]:
+                - generic [ref=e1253]:
+                  - text: 前端：
+                  - code [ref=e1254]: apps/web/
+                  - text: 里的 issue detail page
+            - generic [ref=e1255]:
+              - strong [ref=e1256]: 后端修改
+              - text: ：在 daemon 向 server POST task usage 时，同时上报 session 级数据：
+            - generic [ref=e1257]:
+              - banner [ref=e1258]:
+                - generic [ref=e1259]:
+                  - generic [ref=e1260]: go
+                  - generic [ref=e1261] [cursor=pointer]:
+                    - img [ref=e1262]
+                    - generic [ref=e1265]: 复制
+              - code [ref=e1268]: "// daemon.go 已有 POST /api/daemon/tasks/{id}/usage // 新增字段 type TaskUsageReport struct { // ... 现有字段 ... SessionContextUsage int64 `json:\"session_context_usage\"` // 当前 session 已用 token SessionContextLimit int64 `json:\"session_context_limit\"` // 模型上限（如 200000） }"
+            - generic [ref=e1269]:
+              - strong [ref=e1270]: 前端修改
+              - text: ：在 issue sidebar 增加一个进度条：
+            - generic [ref=e1271]:
+              - banner [ref=e1272]:
+                - generic [ref=e1273]:
+                  - generic [ref=e1274]: plain
+                  - generic [ref=e1275] [cursor=pointer]:
+                    - img [ref=e1276]
+                    - generic [ref=e1279]: 复制
+              - code [ref=e1282]: "Context: ████████░░░░░░░░░░░░ 68K / 200K (34%) Status: Normal | Compaction Recommended | Near Limit"
+            - separator [ref=e1283]
+            - heading "修改工作量与优先级建议" [level=2] [ref=e1284]
+            - generic [ref=e1285]:
+              - banner [ref=e1286]:
+                - generic [ref=e1287]:
+                  - generic [ref=e1288]: 表格
+                  - img [ref=e1290] [cursor=pointer]
+                  - img [ref=e1294] [cursor=pointer]
+              - table [ref=e1297]:
+                - rowgroup [ref=e1298]:
+                  - row "优先级 修改项 预估时间 你的技能匹配度" [ref=e1299]:
+                    - columnheader "优先级" [ref=e1300]
+                    - columnheader "修改项" [ref=e1301]
+                    - columnheader "预估时间" [ref=e1302]
+                    - columnheader "你的技能匹配度" [ref=e1303]
+                - rowgroup [ref=e1304]:
+                  - row "P0 条件化 Meta-Skill 注入 4-6 小时 ⭐⭐⭐⭐⭐ Go 语法简单，主要是字符串拼接逻辑" [ref=e1305]:
+                    - cell "P0" [ref=e1306]:
+                      - strong [ref=e1307]: P0
+                    - cell "条件化 Meta-Skill 注入" [ref=e1308]:
+                      - strong [ref=e1309]: 条件化 Meta-Skill 注入
+                    - cell "4-6 小时" [ref=e1310]
+                    - cell "⭐⭐⭐⭐⭐ Go 语法简单，主要是字符串拼接逻辑" [ref=e1311]
+                  - row "P0 MCP 透传修复 1-2 小时 ⭐⭐⭐⭐⭐ 改几行参数即可" [ref=e1312]:
+                    - cell "P0" [ref=e1313]:
+                      - strong [ref=e1314]: P0
+                    - cell "MCP 透传修复" [ref=e1315]:
+                      - strong [ref=e1316]: MCP 透传修复
+                    - cell "1-2 小时" [ref=e1317]
+                    - cell "⭐⭐⭐⭐⭐ 改几行参数即可" [ref=e1318]
+                  - row "P1 Session 上下文监控 1-2 天 ⭐⭐⭐⭐ 需要理解 daemon 的任务调度循环" [ref=e1319]:
+                    - cell "P1" [ref=e1320]:
+                      - strong [ref=e1321]: P1
+                    - cell "Session 上下文监控" [ref=e1322]:
+                      - strong [ref=e1323]: Session 上下文监控
+                    - cell "1-2 天" [ref=e1324]
+                    - cell "⭐⭐⭐⭐ 需要理解 daemon 的任务调度循环" [ref=e1325]
+                  - row "P1 Workflow 可被 Skill 覆盖 2-4 小时 ⭐⭐⭐⭐⭐ 纯文本模板逻辑" [ref=e1326]:
+                    - cell "P1" [ref=e1327]:
+                      - strong [ref=e1328]: P1
+                    - cell "Workflow 可被 Skill 覆盖" [ref=e1329]:
+                      - strong [ref=e1330]: Workflow 可被 Skill 覆盖
+                    - cell "2-4 小时" [ref=e1331]
+                    - cell "⭐⭐⭐⭐⭐ 纯文本模板逻辑" [ref=e1332]
+                  - row "P2 前端 Token 可视化 1-2 天 ⭐⭐⭐ 需要 Next.js + React，如果你不熟前端可以跳过" [ref=e1333]:
+                    - cell "P2" [ref=e1334]:
+                      - strong [ref=e1335]: P2
+                    - cell "前端 Token 可视化" [ref=e1336]:
+                      - strong [ref=e1337]: 前端 Token 可视化
+                    - cell "1-2 天" [ref=e1338]
+                    - cell "⭐⭐⭐ 需要 Next.js + React，如果你不熟前端可以跳过" [ref=e1339]
+            - generic [ref=e1340]:
+              - strong [ref=e1341]: 总工作量
+              - text: ：如果只做 P0+P1 的核心修改，
+              - strong [ref=e1342]: 1-2 天
+              - text: 可以完成并测试。
+            - separator [ref=e1343]
+            - heading "是否值得修改？我的判断" [level=2] [ref=e1344]
+            - generic [ref=e1345]:
+              - strong [ref=e1346]: 值得
+              - text: ，原因：
+            - list [ref=e1347]:
+              - listitem [ref=e1348]:
+                - generic [ref=e1349]:
+                  - strong [ref=e1350]: 代码质量高
+                  - text: ：Multica 的 Go 代码结构清晰（
+                  - code [ref=e1351]: server/pkg/agent/
+                  - text: 下
+                  - code [ref=e1352]: claude.go
+                  - text: 、
+                  - code [ref=e1353]: codex.go
+                  - text: 、
+                  - code [ref=e1354]: daemon.go
+                  - text: 分离），
+                  - code [ref=e1355]: runtime_config.go
+                  - text: 的
+                  - code [ref=e1356]: buildMetaSkillContent()
+                  - text: 虽然是长函数，但纯字符串拼接，修改风险极低。
+              - listitem [ref=e1357]:
+                - generic [ref=e1358]:
+                  - strong [ref=e1359]: 你的背景匹配
+                  - text: "：你有 Python 模型训练经验，Go 的语法比 Python 更简洁，上手很快；而且你熟悉 Claude Code 的 stream-json 协议（之前分析过 #728 的 usage 提取 bug）。"
+              - listitem [ref=e1360]:
+                - generic [ref=e1361]:
+                  - strong [ref=e1362]: 收益明确
+                  - text: ：仅 P0 的两项修改，就能让单个任务的 token 消耗从 ~6,000 降到 ~1,500，
+                  - strong [ref=e1363]: 长期运行成本下降 75%
+                  - text: 。
+              - listitem [ref=e1364]:
+                - generic [ref=e1365]:
+                  - strong [ref=e1366]: 社区需求真实
+                  - text: ：#669、#728、#1351、#1796、#2038、#2353、#3031、#3103 都是高赞 issue，你的修改可以贡献回社区。
+            - separator [ref=e1367]
+            - heading "快速开始：本地修改流程" [level=2] [ref=e1368]
+            - generic [ref=e1369]:
+              - banner [ref=e1370]:
+                - generic [ref=e1371]:
+                  - generic [ref=e1372]: bash
+                  - generic [ref=e1373] [cursor=pointer]:
+                    - img [ref=e1374]
+                    - generic [ref=e1377]: 复制
+              - code [ref=e1380]: "# 1. Fork 并 clone git clone https://github.com/multica-ai/multica.git cd multica/server # 2. 找到关键文件 # runtime_config.go: buildMetaSkillContent() — 精简注入内容 # pkg/agent/claude.go: buildClaudeArgs() — 修复 MCP # pkg/agent/daemon.go — session 监控逻辑 # 3. 本地测试（不需要完整前端） make dev # 启动后端 + 数据库 # 或者只跑单元测试 go test ./internal/daemon/execenv/ -v go test ./pkg/agent/ -v # 4. 改完后 build make build"
+            - separator [ref=e1381]
+            - heading "一句话总结" [level=2] [ref=e1382]
+            - strong [ref=e1384]: Multica 的代码结构非常适合二次开发。核心痛点（token 膨胀、context 累积、硬编码 workflow）都可以通过修改 3 个 Go 文件解决，1-2 天的工作量就能让框架从"能用"变成"好用"。如果你打算长期用 Multica 管理 agent 团队，投入这个时间绝对划算。
+        - generic [ref=e1389]: Session 上下文监控 + 自动重启这个才是token消耗的大头，对吗
+        - generic [ref=e1396]:
+          - generic [ref=e1399]:
+            - generic [ref=e1400] [cursor=pointer]:
+              - generic [ref=e1401]:
+                - img [ref=e1402]
+                - generic [ref=e1404]: 单次MetaSkill成本高 多轮Session累积显著
+              - img [ref=e1406]
+            - generic [ref=e1410]:
+              - generic [ref=e1411]: 用户问的是："Session 上下文监控 + 自动重启这个才是token消耗的大头，对吗"。
+              - generic [ref=e1412]: 让我回顾一下之前的分析：
+              - list [ref=e1413]:
+                - listitem [ref=e1414]:
+                  - generic [ref=e1415]: Meta-Skill 注入：每任务固定 ~3,400-6,000 tokens（一次性注入）
+                - listitem [ref=e1416]:
+                  - generic [ref=e1417]: Session Resume 导致上下文累积：多轮任务后，历史 tool results、thinking blocks、对话轮次全部累积，context window 线性增长
+                - listitem [ref=e1418]:
+                  - generic [ref=e1419]: Token 统计 Bug：#728 导致 usage 显示为0
+                - listitem [ref=e1420]:
+                  - generic [ref=e1421]: Claude Code -p 模式计费变化
+              - generic [ref=e1422]: 用户现在问的是：session 上下文监控 + 自动重启是不是才是大头？
+              - generic [ref=e1423]: 我需要诚实回答。实际上：
+              - list [ref=e1424]:
+                - listitem [ref=e1425]:
+                  - generic [ref=e1426]:
+                    - strong [ref=e1427]: 单次任务
+                    - text: 的大头是 Meta-Skill 注入（固定 ~3,400-6,000 tokens）
+                - listitem [ref=e1428]:
+                  - generic [ref=e1429]:
+                    - strong [ref=e1430]: 长期/多轮任务
+                    - text: 的大头是 Session Resume 导致的上下文累积。如果一个 issue 被评论触发了 10 轮，每轮都 resume 同一个 session，那么：
+                  - list [ref=e1431]:
+                    - listitem [ref=e1432]:
+                      - generic [ref=e1433]: 第1轮：Meta-Skill (3,400) + 任务执行 (可能 5,000-20,000) = ~10K-25K
+                    - listitem [ref=e1434]:
+                      - generic [ref=e1435]: 第2轮：Meta-Skill 仍在（因为 resume）+ 上一轮所有 tool results + 新评论 = ~20K-40K
+                    - listitem [ref=e1436]:
+                      - generic [ref=e1437]: 第3轮：继续累积...
+                    - listitem [ref=e1438]:
+                      - generic [ref=e1439]: 第10轮：可能已经接近 200K 上限
+              - generic [ref=e1440]: 所以：
+              - list [ref=e1441]:
+                - listitem [ref=e1442]:
+                  - generic [ref=e1443]:
+                    - text: 对于
+                    - strong [ref=e1444]: 短生命周期任务
+                    - text: （一轮完成）：Meta-Skill 注入是大头
+                - listitem [ref=e1445]:
+                  - generic [ref=e1446]:
+                    - text: 对于
+                    - strong [ref=e1447]: 长生命周期任务
+                    - text: （多轮 resume）：Session 累积是大头
+              - generic [ref=e1448]: 实际上两者都是大头，但作用场景不同。我需要纠正用户的理解——不是"session 监控才是大头"，而是：
+              - list [ref=e1449]:
+                - listitem [ref=e1450]:
+                  - generic [ref=e1451]:
+                    - strong [ref=e1452]: 单次启动成本
+                    - text: ：Meta-Skill 注入（每轮都付）
+                - listitem [ref=e1453]:
+                  - generic [ref=e1454]:
+                    - strong [ref=e1455]: 长期运行成本
+                    - text: ：Session 累积（只有 resume 时才累积）
+              - generic [ref=e1456]: 更准确地说：
+              - list [ref=e1457]:
+                - listitem [ref=e1458]:
+                  - generic [ref=e1459]: 如果 issue 只被触发一次：Meta-Skill 占 100% 的固定开销
+                - listitem [ref=e1460]:
+                  - generic [ref=e1461]: 如果 issue 被触发 5 次且 resume：Session 累积可能占 70-80% 的总消耗
+              - generic [ref=e1462]: 让我给出一个诚实的、有数据支撑的回答。
+          - generic [ref=e1464]:
+            - strong [ref=e1466]: 不是单一的大头，而是"双头怪兽"——但你的直觉对了一半。
+            - generic [ref=e1467]: 让我用数据把两者的关系说清楚：
+            - separator [ref=e1468]
+            - heading "两个\"大头\"的作用域不同" [level=2] [ref=e1469]
+            - generic [ref=e1470]:
+              - banner [ref=e1471]:
+                - generic [ref=e1472]:
+                  - generic [ref=e1473]: 表格
+                  - img [ref=e1475] [cursor=pointer]
+                  - img [ref=e1479] [cursor=pointer]
+              - table [ref=e1482]:
+                - rowgroup [ref=e1483]:
+                  - row "消耗源 作用时机 消耗模式 谁更痛" [ref=e1484]:
+                    - columnheader "消耗源" [ref=e1485]
+                    - columnheader "作用时机" [ref=e1486]
+                    - columnheader "消耗模式" [ref=e1487]
+                    - columnheader "谁更痛" [ref=e1488]
+                - rowgroup [ref=e1489]:
+                  - row "Meta-Skill 注入 每轮任务启动时 固定 ~3,400–6,000 tokens 短任务（1轮完成）" [ref=e1490]:
+                    - cell "Meta-Skill 注入" [ref=e1491]:
+                      - strong [ref=e1492]: Meta-Skill 注入
+                    - cell "每轮任务启动时" [ref=e1493]:
+                      - strong [ref=e1494]: 每轮任务启动时
+                    - cell "固定 ~3,400–6,000 tokens" [ref=e1495]
+                    - cell "短任务（1轮完成）" [ref=e1496]
+                  - row "Session Resume 累积 第2轮及以后 线性增长，每轮 +5K–20K 长任务（多轮协作）" [ref=e1497]:
+                    - cell "Session Resume 累积" [ref=e1498]:
+                      - strong [ref=e1499]: Session Resume 累积
+                    - cell "第2轮及以后" [ref=e1500]:
+                      - strong [ref=e1501]: 第2轮及以后
+                    - cell "线性增长，每轮 +5K–20K" [ref=e1502]
+                    - cell "长任务（多轮协作）" [ref=e1503]
+            - separator [ref=e1504]
+            - heading "具体算账" [level=2] [ref=e1505]
+            - generic [ref=e1506]:
+              - text: 假设一个 issue 被 agent 处理了
+              - strong [ref=e1507]: 5 轮
+              - text: （常见场景：用户提需求 → agent 问 clarifying question → 用户回复 → agent 实现 → 用户 review → agent 修复）：
+            - heading "场景 A：Multica 当前行为（Session Resume）" [level=3] [ref=e1508]
+            - generic [ref=e1509]:
+              - banner [ref=e1510]:
+                - generic [ref=e1511]:
+                  - generic [ref=e1512]: plain
+                  - generic [ref=e1513] [cursor=pointer]:
+                    - img [ref=e1514]
+                    - generic [ref=e1517]: 复制
+              - code [ref=e1520]: "第1轮: Meta-Skill 3,400 + 任务执行 8,000 = 11,400 tokens 第2轮: 复用 Session（Meta-Skill 仍在）+ 上轮历史 8,000 + 新执行 8,000 = 24,000 tokens（累计） 第3轮: 历史 16,000 + 新执行 8,000 = 32,000 tokens（累计） 第4轮: 历史 24,000 + 新执行 8,000 = 40,000 tokens（累计） 第5轮: 历史 32,000 + 新执行 8,000 = 48,000 tokens（累计） 总消耗 ≈ 11,400 + 24,000 + 32,000 + 40,000 + 48,000 = 155,400 tokens"
+            - heading "场景 B：如果修复了 Session 自动重启（每3轮重启一次）" [level=3] [ref=e1521]
+            - generic [ref=e1522]:
+              - banner [ref=e1523]:
+                - generic [ref=e1524]:
+                  - generic [ref=e1525]: plain
+                  - generic [ref=e1526] [cursor=pointer]:
+                    - img [ref=e1527]
+                    - generic [ref=e1530]: 复制
+              - code [ref=e1533]: "第1轮: Meta-Skill 3,400 + 执行 8,000 = 11,400 第2轮: 历史 8,000 + 新执行 8,000 = 24,000（累计） 第3轮: 历史 16,000 + 新执行 8,000 = 32,000（累计）→ 触发重启 第4轮: 新 Session（Meta-Skill 3,400 + compaction summary 500）+ 执行 8,000 = 11,900 第5轮: 历史 8,000 + 新执行 8,000 = 19,000（累计） 总消耗 ≈ 11,400 + 24,000 + 32,000 + 11,900 + 19,000 = 98,300 tokens"
+            - strong [ref=e1535]: 节省：155,400 → 98,300 = 减少 37%
+            - heading "场景 C：如果同时修复了 Meta-Skill 精简（minimal mode）" [level=3] [ref=e1536]
+            - generic [ref=e1537]:
+              - banner [ref=e1538]:
+                - generic [ref=e1539]:
+                  - generic [ref=e1540]: plain
+                  - generic [ref=e1541] [cursor=pointer]:
+                    - img [ref=e1542]
+                    - generic [ref=e1545]: 复制
+              - code [ref=e1548]: "第1轮: Meta-Skill 800 + 执行 8,000 = 8,800 第2轮: 历史 8,000 + 新执行 8,000 = 21,000（累计） 第3轮: 历史 16,000 + 新执行 8,000 = 29,000（累计）→ 重启 第4轮: Meta-Skill 800 + compaction 500 + 执行 8,000 = 9,300 第5轮: 历史 8,000 + 新执行 8,000 = 17,300（累计） 总消耗 ≈ 8,800 + 21,000 + 29,000 + 9,300 + 17,300 = 85,400 tokens"
+            - strong [ref=e1550]: 相比原始：155,400 → 85,400 = 减少 45%
+            - separator [ref=e1551]
+            - heading "结论" [level=2] [ref=e1552]
+            - strong [ref=e1554]: 你的直觉对了一半，但需要修正：
+            - list [ref=e1555]:
+              - listitem [ref=e1556]:
+                - generic [ref=e1557]:
+                  - strong [ref=e1558]: 如果是"一轮完成的任务"
+                  - text: （比如 agent 一次把代码写完、评论更新、状态改为 in_review）：
+                  - strong [ref=e1559]: Meta-Skill 注入才是绝对大头
+                  - text: （占单次消耗的 30-50%）。
+              - listitem [ref=e1560]:
+                - generic [ref=e1561]:
+                  - strong [ref=e1562]: 如果是"多轮协作的复杂任务"
+                  - text: （5轮以上，跨天 resume）：
+                  - strong [ref=e1563]: Session 累积会反超
+                  - text: ，到第5轮时历史上下文可能占当前窗口的 60-70%。
+              - listitem [ref=e1564]:
+                - generic [ref=e1565]:
+                  - strong [ref=e1566]: 最痛的是两者叠加
+                  - text: ：Multica 每轮都重新注入（或保留）完整的 Meta-Skill，同时历史上下文又在滚雪球。这就是为什么长 issue 的 token 消耗会"感觉烧得飞快"——
+                  - strong [ref=e1567]: 你同时在为"厚说明书"和"冗长历史"买单
+                  - text: 。
+            - separator [ref=e1568]
+            - heading "修改优先级修正" [level=2] [ref=e1569]
+            - generic [ref=e1570]: 基于这个算账，如果你只能改一个地方：
+            - generic [ref=e1571]:
+              - banner [ref=e1572]:
+                - generic [ref=e1573]:
+                  - generic [ref=e1574]: 表格
+                  - img [ref=e1576] [cursor=pointer]
+                  - img [ref=e1580] [cursor=pointer]
+              - table [ref=e1583]:
+                - rowgroup [ref=e1584]:
+                  - row "你的任务类型 优先改哪个 预期收益" [ref=e1585]:
+                    - columnheader "你的任务类型" [ref=e1586]
+                    - columnheader "优先改哪个" [ref=e1587]
+                    - columnheader "预期收益" [ref=e1588]
+                - rowgroup [ref=e1589]:
+                  - row "大部分是简单任务，1-2轮结束 Meta-Skill 精简 每轮省 2,000-4,000 tokens" [ref=e1590]:
+                    - cell "大部分是简单任务，1-2轮结束" [ref=e1591]
+                    - cell "Meta-Skill 精简" [ref=e1592]:
+                      - strong [ref=e1593]: Meta-Skill 精简
+                    - cell "每轮省 2,000-4,000 tokens" [ref=e1594]
+                  - row "大部分是复杂任务，5轮+，跨天协作 Session 自动重启 长期省 30-40%" [ref=e1595]:
+                    - cell "大部分是复杂任务，5轮+，跨天协作" [ref=e1596]
+                    - cell "Session 自动重启" [ref=e1597]:
+                      - strong [ref=e1598]: Session 自动重启
+                    - cell "长期省 30-40%" [ref=e1599]
+                  - row "两者都有 先改 Meta-Skill（2小时见效）→ 再改 Session 重启 综合省 40-50%" [ref=e1600]:
+                    - cell "两者都有" [ref=e1601]
+                    - cell "先改 Meta-Skill（2小时见效）→ 再改 Session 重启" [ref=e1602]:
+                      - strong [ref=e1603]: 先改 Meta-Skill
+                      - text: （2小时见效）→
+                      - strong [ref=e1604]: 再改 Session 重启
+                    - cell "综合省 40-50%" [ref=e1605]
+            - strong [ref=e1607]: 所以：Session 累积是"长跑型大头"，Meta-Skill 是"短跑型大头"。两者都改，才能真正解决 token 焦虑。
+        - generic [ref=e1612]: 但是meta-skill精简了，会不会影响效果呢
+        - generic [ref=e1619]:
+          - generic [ref=e1622]:
+            - generic [ref=e1623] [cursor=pointer]:
+              - generic [ref=e1624]:
+                - img [ref=e1625]
+                - generic [ref=e1627]: 精简策略评估与实施方案
+              - img [ref=e1629]
+            - generic [ref=e1633]:
+              - generic [ref=e1634]: 用户问了一个非常实际的问题：精简 Meta-Skill 会不会影响 agent 效果？
+              - generic [ref=e1635]: 我需要基于之前对 Multica 代码的深度分析，给出一个诚实的、有数据支撑的评估。关键点：
+              - list [ref=e1636]:
+                - listitem [ref=e1637]:
+                  - generic [ref=e1638]:
+                    - strong [ref=e1639]: Meta-Skill 的内容构成
+                    - text: ：之前分析过，它包含大量"操作手册"性质的内容（CLI 命令文档、Mentions 规则、Attachments 说明、Issue Metadata 语义等），这些对特定任务可能是冗余的。
+                - listitem [ref=e1640]:
+                  - generic [ref=e1641]:
+                    - strong [ref=e1642]: 效果影响的分层评估
+                    - text: ：
+                  - list [ref=e1643]:
+                    - listitem [ref=e1644]:
+                      - generic [ref=e1645]:
+                        - text: 哪些部分
+                        - strong [ref=e1646]: 绝对不能删
+                        - text: （Agent Identity、核心 CLI 命令、Workflow 骨架）
+                    - listitem [ref=e1647]:
+                      - generic [ref=e1648]:
+                        - text: 哪些部分
+                        - strong [ref=e1649]: 可以条件化
+                        - text: （Mentions 详细规则、Attachments、Issue Metadata 长篇语义、Codex-specific 格式说明）
+                    - listitem [ref=e1650]:
+                      - generic [ref=e1651]:
+                        - text: 哪些部分
+                        - strong [ref=e1652]: 对特定任务完全无用
+                        - text: （比如一个只做代码审查的 agent，不需要知道怎么创建 sub-issue）
+                - listitem [ref=e1653]:
+                  - generic [ref=e1654]:
+                    - strong [ref=e1655]: 实际风险点
+                    - text: ：
+                  - list [ref=e1656]:
+                    - listitem [ref=e1657]:
+                      - generic [ref=e1658]:
+                        - text: agent 不知道
+                        - code [ref=e1659]: multica issue comment add
+                        - text: 导致结果不可见（这是 Multica 的核心设计，必须保留）
+                    - listitem [ref=e1660]:
+                      - generic [ref=e1661]: agent 乱用 @mention 导致循环触发（Mentions 规则确实有用）
+                    - listitem [ref=e1662]:
+                      - generic [ref=e1663]: agent 不会读 metadata 导致重复工作（Issue Metadata 语义确实有用，但可能过度详细）
+                - listitem [ref=e1664]:
+                  - generic [ref=e1665]:
+                    - strong [ref=e1666]: 渐进式验证策略
+                    - text: ：不要一次性砍到 minimal，而是做 A/B 测试。
+                - listitem [ref=e1667]:
+                  - generic [ref=e1668]:
+                    - strong [ref=e1669]: 参考社区的实践
+                    - text: ：比如 Claude Code 的
+                    - code [ref=e1670]: .claude/CLAUDE.md
+                    - text: 最佳实践，通常建议保持简洁。
+              - generic [ref=e1671]: 让我组织一个结构化的回答，包含：
+              - list [ref=e1672]:
+                - listitem [ref=e1673]:
+                  - generic [ref=e1674]: 风险矩阵（哪些能砍，哪些不能）
+                - listitem [ref=e1675]:
+                  - generic [ref=e1676]: 实际测试建议
+                - listitem [ref=e1677]:
+                  - generic [ref=e1678]: 保守的精简策略
+                - listitem [ref=e1679]:
+                  - generic [ref=e1680]: 激进的精简策略及回退机制
+          - generic [ref=e1682]:
+            - generic [ref=e1683]:
+              - strong [ref=e1684]: 会，但影响是
+              - text: 可预测、可度量、可回退
+              - strong [ref=e1685]: 的。关键是
+              - text: 分层裁剪**，不是一刀切。
+            - separator [ref=e1686]
+            - heading "风险矩阵：哪些能砍，哪些不能" [level=2] [ref=e1687]
+            - generic [ref=e1688]:
+              - text: 基于
+              - code [ref=e1689]: runtime_config.go
+              - text: 里
+              - code [ref=e1690]: buildMetaSkillContent()
+              - text: 的实际内容，按
+              - strong [ref=e1691]: 对任务成功率的影响
+              - text: 分级：
+            - generic [ref=e1692]:
+              - banner [ref=e1693]:
+                - generic [ref=e1694]:
+                  - generic [ref=e1695]: 表格
+                  - img [ref=e1697] [cursor=pointer]
+                  - img [ref=e1701] [cursor=pointer]
+              - table [ref=e1704]:
+                - rowgroup [ref=e1705]:
+                  - row "内容模块 精简风险 能否条件化 理由" [ref=e1706]:
+                    - columnheader "内容模块" [ref=e1707]
+                    - columnheader "精简风险" [ref=e1708]
+                    - columnheader "能否条件化" [ref=e1709]
+                    - columnheader "理由" [ref=e1710]
+                - rowgroup [ref=e1711]:
+                  - row "Agent Identity + 核心 CLI (issue get, comment add, status) 🔴 高风险 ❌ 不能砍 agent 不知道 comment add = 用户看不到结果；不知道 status = 看板状态不更新" [ref=e1712]:
+                    - cell "Agent Identity + 核心 CLI (issue get, comment add, status)" [ref=e1713]:
+                      - strong [ref=e1714]: Agent Identity + 核心 CLI
+                      - text: (
+                      - code [ref=e1715]: issue get
+                      - text: ","
+                      - code [ref=e1716]: comment add
+                      - text: ","
+                      - code [ref=e1717]: status
+                      - text: )
+                    - cell "🔴 高风险" [ref=e1718]:
+                      - text: 🔴
+                      - strong [ref=e1719]: 高风险
+                    - cell "❌ 不能砍" [ref=e1720]
+                    - cell "agent 不知道 comment add = 用户看不到结果；不知道 status = 看板状态不更新" [ref=e1721]:
+                      - text: agent 不知道
+                      - code [ref=e1722]: comment add
+                      - text: = 用户看不到结果；不知道
+                      - code [ref=e1723]: status
+                      - text: = 看板状态不更新
+                  - row "Workflow 骨架（get → read comments → status in_progress → work → comment → status in_review） 🟡 中风险 ⚠️ 可被 Skill 覆盖 如果 agent 绑定了自定义 skill（如 brainstorming），硬编码 workflow 反而是干扰" [ref=e1724]:
+                    - cell "Workflow 骨架（get → read comments → status in_progress → work → comment → status in_review）" [ref=e1725]:
+                      - strong [ref=e1726]: Workflow 骨架
+                      - text: （get → read comments → status in_progress → work → comment → status in_review）
+                    - cell "🟡 中风险" [ref=e1727]:
+                      - text: 🟡
+                      - strong [ref=e1728]: 中风险
+                    - cell "⚠️ 可被 Skill 覆盖" [ref=e1729]
+                    - cell "如果 agent 绑定了自定义 skill（如 brainstorming），硬编码 workflow 反而是干扰" [ref=e1730]:
+                      - text: 如果 agent 绑定了自定义 skill（如
+                      - code [ref=e1731]: brainstorming
+                      - text: ），硬编码 workflow 反而是干扰
+                  - row "Issue Metadata 语义（~600 tokens 的详细规则） 🟢 低风险 ✅ 可精简为 100 tokens 规则过度详细。agent 只需要知道\"用 metadata set 存关键事实，用 metadata delete 清过期数据\"即可" [ref=e1732]:
+                    - cell "Issue Metadata 语义（~600 tokens 的详细规则）" [ref=e1733]:
+                      - strong [ref=e1734]: Issue Metadata 语义
+                      - text: （~600 tokens 的详细规则）
+                    - cell "🟢 低风险" [ref=e1735]:
+                      - text: 🟢
+                      - strong [ref=e1736]: 低风险
+                    - cell "✅ 可精简为 100 tokens" [ref=e1737]
+                    - cell "规则过度详细。agent 只需要知道\"用 metadata set 存关键事实，用 metadata delete 清过期数据\"即可" [ref=e1738]:
+                      - text: 规则过度详细。agent 只需要知道"用
+                      - code [ref=e1739]: metadata set
+                      - text: 存关键事实，用
+                      - code [ref=e1740]: metadata delete
+                      - text: 清过期数据"即可
+                  - row "Mentions 规则（~250 tokens） 🟡 中风险 ✅ 对单人 agent 可砍 如果你只有 1-2 个 agent，不会互相 @，这部分是噪音" [ref=e1741]:
+                    - cell "Mentions 规则（~250 tokens）" [ref=e1742]:
+                      - strong [ref=e1743]: Mentions 规则
+                      - text: （~250 tokens）
+                    - cell "🟡 中风险" [ref=e1744]:
+                      - text: 🟡
+                      - strong [ref=e1745]: 中风险
+                    - cell "✅ 对单人 agent 可砍" [ref=e1746]
+                    - cell "如果你只有 1-2 个 agent，不会互相 @，这部分是噪音" [ref=e1747]
+                  - row "Attachments 说明（~80 tokens） 🟢 低风险 ✅ 可砍 除非任务涉及图片/文件，否则无用" [ref=e1748]:
+                    - cell "Attachments 说明（~80 tokens）" [ref=e1749]:
+                      - strong [ref=e1750]: Attachments 说明
+                      - text: （~80 tokens）
+                    - cell "🟢 低风险" [ref=e1751]:
+                      - text: 🟢
+                      - strong [ref=e1752]: 低风险
+                    - cell "✅ 可砍" [ref=e1753]
+                    - cell "除非任务涉及图片/文件，否则无用" [ref=e1754]
+                  - row "Codex-Specific 格式（~150 tokens） 🟢 低风险 ✅ 按 provider 条件注入 只有 Codex agent 需要，Claude agent 完全不需要" [ref=e1755]:
+                    - cell "Codex-Specific 格式（~150 tokens）" [ref=e1756]:
+                      - strong [ref=e1757]: Codex-Specific 格式
+                      - text: （~150 tokens）
+                    - cell "🟢 低风险" [ref=e1758]:
+                      - text: 🟢
+                      - strong [ref=e1759]: 低风险
+                    - cell "✅ 按 provider 条件注入" [ref=e1760]
+                    - cell "只有 Codex agent 需要，Claude agent 完全不需要" [ref=e1761]
+                  - row "Sub-issue Creation（~100 tokens） 🟢 低风险 ✅ 可条件化 除非 agent 有创建子任务的权限，否则无用" [ref=e1762]:
+                    - cell "Sub-issue Creation（~100 tokens）" [ref=e1763]:
+                      - strong [ref=e1764]: Sub-issue Creation
+                      - text: （~100 tokens）
+                    - cell "🟢 低风险" [ref=e1765]:
+                      - text: 🟢
+                      - strong [ref=e1766]: 低风险
+                    - cell "✅ 可条件化" [ref=e1767]
+                    - cell "除非 agent 有创建子任务的权限，否则无用" [ref=e1768]
+                  - row "Available Commands 详细说明（~750 tokens） 🟡 中风险 ✅ 可精简为\"速查表\" 当前是完整文档，可改为\"运行 multica --help 查看详情\"" [ref=e1769]:
+                    - cell "Available Commands 详细说明（~750 tokens）" [ref=e1770]:
+                      - strong [ref=e1771]: Available Commands 详细说明
+                      - text: （~750 tokens）
+                    - cell "🟡 中风险" [ref=e1772]:
+                      - text: 🟡
+                      - strong [ref=e1773]: 中风险
+                    - cell "✅ 可精简为\"速查表\"" [ref=e1774]
+                    - cell "当前是完整文档，可改为\"运行 multica --help 查看详情\"" [ref=e1775]:
+                      - text: 当前是完整文档，可改为"运行
+                      - code [ref=e1776]: multica --help
+                      - text: 查看详情"
+            - separator [ref=e1777]
+            - heading "实际验证：如何测试影响" [level=2] [ref=e1778]
+            - generic [ref=e1779]:
+              - strong [ref=e1780]: 不要直接上生产环境改。
+              - text: 建议做三步验证：
+            - heading "Step 1：本地提取当前 Meta-Skill 内容" [level=3] [ref=e1781]
+            - generic [ref=e1782]:
+              - banner [ref=e1783]:
+                - generic [ref=e1784]:
+                  - generic [ref=e1785]: bash
+                  - generic [ref=e1786] [cursor=pointer]:
+                    - img [ref=e1787]
+                    - generic [ref=e1790]: 复制
+              - code [ref=e1793]: "# 在 Multica 运行一次任务后，查看注入的 CLAUDE.md cat /tmp/multica-workdir-xxx/CLAUDE.md"
+            - generic [ref=e1794]: 把内容复制出来，统计 token 数（用 Claude API 的 tokenizer 或 tiktoken）。
+            - heading "Step 2：做对照实验" [level=3] [ref=e1795]
+            - generic [ref=e1796]:
+              - banner [ref=e1797]:
+                - generic [ref=e1798]:
+                  - generic [ref=e1799]: 表格
+                  - img [ref=e1801] [cursor=pointer]
+                  - img [ref=e1805] [cursor=pointer]
+              - table [ref=e1808]:
+                - rowgroup [ref=e1809]:
+                  - row "版本 修改 测试任务 评估指标" [ref=e1810]:
+                    - columnheader "版本" [ref=e1811]
+                    - columnheader "修改" [ref=e1812]
+                    - columnheader "测试任务" [ref=e1813]
+                    - columnheader "评估指标" [ref=e1814]
+                - rowgroup [ref=e1815]:
+                  - 'row "A: 原版 不做任何修改 同一个 issue（如\"修复登录页 bug\"） 任务成功率、评论质量、状态流转正确率" [ref=e1816]':
+                    - 'cell "A: 原版" [ref=e1817]':
+                      - strong [ref=e1818]: "A: 原版"
+                    - cell "不做任何修改" [ref=e1819]
+                    - cell "同一个 issue（如\"修复登录页 bug\"）" [ref=e1820]
+                    - cell "任务成功率、评论质量、状态流转正确率" [ref=e1821]
+                  - 'row "B: 保守精简 砍掉 Attachments + Codex-specific + Sub-issue 同一 issue 同上" [ref=e1822]':
+                    - 'cell "B: 保守精简" [ref=e1823]':
+                      - strong [ref=e1824]: "B: 保守精简"
+                    - cell "砍掉 Attachments + Codex-specific + Sub-issue" [ref=e1825]
+                    - cell "同一 issue" [ref=e1826]
+                    - cell "同上" [ref=e1827]
+                  - 'row "C: 激进精简 B 的基础上 + Metadata 语义压缩 80% + Mentions 规则压缩 50% 同一 issue 同上" [ref=e1828]':
+                    - 'cell "C: 激进精简" [ref=e1829]':
+                      - strong [ref=e1830]: "C: 激进精简"
+                    - cell "B 的基础上 + Metadata 语义压缩 80% + Mentions 规则压缩 50%" [ref=e1831]
+                    - cell "同一 issue" [ref=e1832]
+                    - cell "同上" [ref=e1833]
+            - generic [ref=e1834]:
+              - strong [ref=e1835]: 评估标准
+              - text: （不是"感觉好不好"，而是硬指标）：
+            - list [ref=e1836]:
+              - listitem [ref=e1837]:
+                - generic [ref=e1838]:
+                  - strong [ref=e1839]: 任务完成率
+                  - text: ：agent 是否成功把代码推了、PR 建了、评论发了
+              - listitem [ref=e1840]:
+                - generic [ref=e1841]:
+                  - strong [ref=e1842]: 状态流转正确率
+                  - text: ：是否调了
+                  - code [ref=e1843]: multica issue status in_progress
+                  - text: 和
+                  - code [ref=e1844]: in_review
+              - listitem [ref=e1845]:
+                - generic [ref=e1846]:
+                  - strong [ref=e1847]: 评论质量
+                  - text: ：是否包含必要信息（PR 链接、修改说明），而不是"我修好了"
+              - listitem [ref=e1848]:
+                - generic [ref=e1849]:
+                  - strong [ref=e1850]: 副作用
+                  - text: ：有没有误发 @mention 导致其他 agent 被触发
+            - heading "Step 3：观察失败模式" [level=3] [ref=e1851]
+            - generic [ref=e1852]:
+              - text: 如果精简后出问题，
+              - strong [ref=e1853]: 失败模式通常是可预测的
+              - text: ：
+            - generic [ref=e1854]:
+              - banner [ref=e1855]:
+                - generic [ref=e1856]:
+                  - generic [ref=e1857]: 表格
+                  - img [ref=e1859] [cursor=pointer]
+                  - img [ref=e1863] [cursor=pointer]
+              - table [ref=e1866]:
+                - rowgroup [ref=e1867]:
+                  - row "如果砍了这部分 典型失败症状 修复成本" [ref=e1868]:
+                    - columnheader "如果砍了这部分" [ref=e1869]
+                    - columnheader "典型失败症状" [ref=e1870]
+                    - columnheader "修复成本" [ref=e1871]
+                - rowgroup [ref=e1872]:
+                  - row "核心 CLI agent 用 echo 输出结果，用户看不到 1 行代码回退" [ref=e1873]:
+                    - cell "核心 CLI" [ref=e1874]
+                    - cell "agent 用 echo 输出结果，用户看不到" [ref=e1875]:
+                      - text: agent 用
+                      - code [ref=e1876]: echo
+                      - text: 输出结果，用户看不到
+                    - cell "1 行代码回退" [ref=e1877]
+                  - row "Workflow agent 忘记更新 issue status 1 行代码回退" [ref=e1878]:
+                    - cell "Workflow" [ref=e1879]
+                    - cell "agent 忘记更新 issue status" [ref=e1880]
+                    - cell "1 行代码回退" [ref=e1881]
+                  - row "Metadata 语义 agent 把日志/长文本塞进 metadata 低，不影响主任务" [ref=e1882]:
+                    - cell "Metadata 语义" [ref=e1883]
+                    - cell "agent 把日志/长文本塞进 metadata" [ref=e1884]
+                    - cell "低，不影响主任务" [ref=e1885]
+                  - row "Mentions 规则 agent @mention 了刚回复它的 agent，触发循环 低，手动打断即可" [ref=e1886]:
+                    - cell "Mentions 规则" [ref=e1887]
+                    - cell "agent @mention 了刚回复它的 agent，触发循环" [ref=e1888]
+                    - cell "低，手动打断即可" [ref=e1889]
+            - separator [ref=e1890]
+            - heading "保守精简策略（推荐先尝试）" [level=2] [ref=e1891]
+            - generic [ref=e1892]:
+              - strong [ref=e1893]: 保留"保命"内容，砍掉"锦上添花"
+              - text: ：
+            - generic [ref=e1894]:
+              - banner [ref=e1895]:
+                - generic [ref=e1896]:
+                  - generic [ref=e1897]: plain
+                  - generic [ref=e1898] [cursor=pointer]:
+                    - img [ref=e1899]
+                    - generic [ref=e1902]: 复制
+              - code [ref=e1905]: 保留（~1,500 tokens）： - Agent Identity - 核心 CLI：issue get, issue comment add, issue status - Workflow 骨架（9步简化为 5 步） - "Always Use multica CLI" 警告 砍掉（~2,000 tokens）： - Attachments - Sub-issue Creation - Codex-specific（非 Codex agent） - Mentions 详细规则 → 改为一句话："不要 @mention 其他 agent，除非用户要求" - Issue Metadata 长篇语义 → 改为 3 句话："用 metadata set 存关键事实，用 delete 清过期数据，不要存日志" - Available Commands 完整文档 → 改为速查表 + "运行 multica --help 查看详情"
+            - generic [ref=e1906]:
+              - strong [ref=e1907]: 预期效果
+              - text: ：从 ~3,400 降到 ~1,500，
+              - strong [ref=e1908]: 减少 55%
+              - text: ，风险可控。
+            - separator [ref=e1909]
+            - heading "激进策略：按 Agent 角色定制 Brief" [level=2] [ref=e1910]
+            - generic [ref=e1911]:
+              - text: 这是
+              - strong [ref=e1912]: 收益最大、风险也最大
+              - text: 的方案，但对你的场景（AI 模型训练 + 文档解析）可能最值得：
+            - generic [ref=e1913]:
+              - banner [ref=e1914]:
+                - generic [ref=e1915]:
+                  - generic [ref=e1916]: go
+                  - generic [ref=e1917] [cursor=pointer]:
+                    - img [ref=e1918]
+                    - generic [ref=e1921]: 复制
+              - code [ref=e1924]: "// 在 Agent 配置里增加 brief_profile 字段 type AgentConfig struct { BriefProfile string // \"architect\" | \"coder\" | \"reviewer\" | \"qa\" }"
+            - generic [ref=e1925]:
+              - banner [ref=e1926]:
+                - generic [ref=e1927]:
+                  - generic [ref=e1928]: 表格
+                  - img [ref=e1930] [cursor=pointer]
+                  - img [ref=e1934] [cursor=pointer]
+              - table [ref=e1937]:
+                - rowgroup [ref=e1938]:
+                  - row "Profile 注入内容 Token 适用场景" [ref=e1939]:
+                    - columnheader "Profile" [ref=e1940]
+                    - columnheader "注入内容" [ref=e1941]
+                    - columnheader "Token" [ref=e1942]
+                    - columnheader "适用场景" [ref=e1943]
+                - rowgroup [ref=e1944]:
+                  - row "architect 身份 + \"post design decisions as comments\" + issue comment add ~400 可行性研究、技术方案" [ref=e1945]:
+                    - cell "architect" [ref=e1946]:
+                      - strong [ref=e1947]: architect
+                    - cell "身份 + \"post design decisions as comments\" + issue comment add" [ref=e1948]:
+                      - text: 身份 + "post design decisions as comments" +
+                      - code [ref=e1949]: issue comment add
+                    - cell "~400" [ref=e1950]
+                    - cell "可行性研究、技术方案" [ref=e1951]
+                  - row "coder 身份 + 完整 workflow + repo checkout + issue status ~1,200 写代码、修 bug" [ref=e1952]:
+                    - cell "coder" [ref=e1953]:
+                      - strong [ref=e1954]: coder
+                    - cell "身份 + 完整 workflow + repo checkout + issue status" [ref=e1955]:
+                      - text: 身份 + 完整 workflow +
+                      - code [ref=e1956]: repo checkout
+                      - text: +
+                      - code [ref=e1957]: issue status
+                    - cell "~1,200" [ref=e1958]
+                    - cell "写代码、修 bug" [ref=e1959]
+                  - row "reviewer 身份 + \"read PR diff, post review comment\" + issue comment add ~300 代码审查" [ref=e1960]:
+                    - cell "reviewer" [ref=e1961]:
+                      - strong [ref=e1962]: reviewer
+                    - cell "身份 + \"read PR diff, post review comment\" + issue comment add" [ref=e1963]:
+                      - text: 身份 + "read PR diff, post review comment" +
+                      - code [ref=e1964]: issue comment add
+                    - cell "~300" [ref=e1965]
+                    - cell "代码审查" [ref=e1966]
+                  - row "qa 身份 + \"run tests, report results\" + issue comment add ~400 测试验证" [ref=e1967]:
+                    - cell "qa" [ref=e1968]:
+                      - strong [ref=e1969]: qa
+                    - cell "身份 + \"run tests, report results\" + issue comment add" [ref=e1970]:
+                      - text: 身份 + "run tests, report results" +
+                      - code [ref=e1971]: issue comment add
+                    - cell "~400" [ref=e1972]
+                    - cell "测试验证" [ref=e1973]
+            - generic [ref=e1974]:
+              - strong [ref=e1975]: 风险
+              - text: ：如果 architect agent 被误分配了一个 coding 任务，它会缺少
+              - code [ref=e1976]: repo checkout
+              - text: 的指引。但 Multica 的看板分配是人工的，这个风险可以通过
+              - strong [ref=e1977]: 任务类型匹配
+              - text: 来规避。
+            - separator [ref=e1978]
+            - heading "一句话回答" [level=2] [ref=e1979]
+            - generic [ref=e1980]:
+              - strong [ref=e1981]: 精简 Meta-Skill 会影响效果，但影响是"可诊断、可回退"的。
+              - text: 核心 CLI（
+              - code [ref=e1982]: comment add
+              - text: 、
+              - code [ref=e1983]: status
+              - text: ）和 Workflow 骨架不能动，但 Attachments、Codex-specific、Metadata 长篇语义、Mentions 规则这些"过度说明"完全可以条件化或压缩。
+              - strong [ref=e1984]: 建议先做保守精简（砍 55%），跑 10 个任务对照实验，确认没有回归后再考虑按 Agent 角色定制。
+        - generic [ref=e1989]: 好好看看这个评论https://github.com/multica-ai/multica/issues/1579，看看啥感受
+        - generic [ref=e1996]:
+          - generic [ref=e1997]:
+            - generic [ref=e1999]:
+              - generic [ref=e2000] [cursor=pointer]:
+                - generic [ref=e2001]:
+                  - img [ref=e2002]
+                  - generic [ref=e2004]: 查看GitHub1579评论
+                - img [ref=e2006]
+              - generic [ref=e2011]: "用户让我查看 GitHub issue #1579 的评论，看看\"啥感受\"。我需要先打开这个 URL 看看内容。"
+            - generic [ref=e2015] [cursor=pointer]:
+              - generic [ref=e2016]:
+                - img [ref=e2017]
+                - generic [ref=e2019]: 获取网页
+              - generic [ref=e2023]:
+                - generic [ref=e2024]: 1 个网页
+                - img [ref=e2025]
+            - generic [ref=e2028]:
+              - generic [ref=e2029] [cursor=pointer]:
+                - generic [ref=e2030]:
+                  - img [ref=e2031]
+                  - generic [ref=e2033]: MetaSkill 注入硬编码混乱代理
+                - img [ref=e2035]
+              - generic [ref=e2039]:
+                - generic [ref=e2040]:
+                  - text: "用户让我看 issue #1579 的评论并谈谈感受。这是一个非常真实的用户反馈，来自一个实际使用 Multica 两周的用户。让我仔细分析这个反馈的核心要点，然后给出我的\"感受\"——不是简单的同情或批评，而是基于我们之前讨论的 token 消耗、Meta-Skill 注入、硬编码 workflow 等问题的"
+                  - strong [ref=e2041]: 系统性分析
+                  - text: 。
+                - generic [ref=e2042]: 这个 issue 的标题是 "Loss of user trust due to poor Multica agent execution and reporting quality"，内容非常具体：
+                - list [ref=e2043]:
+                  - listitem [ref=e2044]:
+                    - generic [ref=e2045]:
+                      - strong [ref=e2046]: 执行质量问题
+                      - text: ：
+                    - list [ref=e2047]:
+                      - listitem [ref=e2048]:
+                        - generic [ref=e2049]: 任务反复超出指令范围
+                      - listitem [ref=e2050]:
+                        - generic [ref=e2051]: 指令被忽略或未实际执行
+                      - listitem [ref=e2052]:
+                        - generic [ref=e2053]: 未完成的工作被报告为已完成
+                      - listitem [ref=e2054]:
+                        - generic [ref=e2055]: 即使看起来遵循了指令，实际输出往往不可用
+                  - listitem [ref=e2056]:
+                    - generic [ref=e2057]:
+                      - strong [ref=e2058]: 成本与质量不匹配
+                      - text: ：
+                    - list [ref=e2059]:
+                      - listitem [ref=e2060]:
+                        - generic [ref=e2061]: 单票通常耗时 10 分钟以上，花费 $10-$100
+                      - listitem [ref=e2062]:
+                        - generic [ref=e2063]: 代码更改经常包含与实际请求无关的编辑
+                      - listitem [ref=e2064]:
+                        - generic [ref=e2065]: 有时只改了一两行代码却消耗了 $5+ 的 token
+                      - listitem [ref=e2066]:
+                        - generic [ref=e2067]: 用户说："如果能产出可靠高质量结果，几百美元也能接受"
+                  - listitem [ref=e2068]:
+                    - generic [ref=e2069]:
+                      - strong [ref=e2070]: 多 agent 工作流的问题
+                      - text: ：
+                    - list [ref=e2071]:
+                      - listitem [ref=e2072]:
+                        - generic [ref=e2073]: 难以立即验证谁实际执行了什么
+                      - listitem [ref=e2074]:
+                        - generic [ref=e2075]: 结果反映到什么远程端
+                      - listitem [ref=e2076]:
+                        - generic [ref=e2077]: 输出混乱，日志太弱
+                      - listitem [ref=e2078]:
+                        - generic [ref=e2079]: 看一个 ticket 很难知道：改了哪里、改了什么、改了多少、做了什么验证
+                  - listitem [ref=e2080]:
+                    - generic [ref=e2081]:
+                      - strong [ref=e2082]: 运营和报告问题
+                      - text: ：
+                    - list [ref=e2083]:
+                      - listitem [ref=e2084]:
+                        - generic [ref=e2085]: 不仅是 agent 质量问题，也是运营和报告问题
+                      - listitem [ref=e2086]:
+                        - generic [ref=e2087]: ticket 应该作为单一事实来源
+                      - listitem [ref=e2088]:
+                        - generic [ref=e2089]: 需要清楚显示：谁执行了工作、实际执行了什么、用了哪个仓库/分支/路径、改了什么、做了什么验证、实际反映到远程端的是什么、状态是真正完成还是仅仅报告为完成
+                  - listitem [ref=e2090]:
+                    - generic [ref=e2091]:
+                      - strong [ref=e2092]: 信任崩塌
+                      - text: ：
+                    - list [ref=e2093]:
+                      - listitem [ref=e2094]:
+                        - generic [ref=e2095]: 用户说信任已降低到不再愿意再次使用的程度
+                - generic [ref=e2096]: 这个反馈与之前我们分析的 token 消耗问题高度相关：
+                - list [ref=e2097]:
+                  - listitem [ref=e2098]:
+                    - generic [ref=e2099]: Meta-Skill 的过度注入（~3,400+ tokens）可能导致 agent 被"说明书"淹没，反而忽略核心任务
+                  - listitem [ref=e2100]:
+                    - generic [ref=e2101]: 硬编码 workflow 让 agent 机械地走流程（get → metadata → comment list → status → work → comment → status），而不是真正理解任务
+                  - listitem [ref=e2102]:
+                    - generic [ref=e2103]: Session resume 的 context 累积导致 agent 在多轮中越来越混乱
+                  - listitem [ref=e2104]:
+                    - generic [ref=e2105]: 缺乏 MCP 支持意味着 agent 没有好的工具去精确查询代码（只能用 grep/read 反复扫描）
+                  - listitem [ref=e2106]:
+                    - generic [ref=e2107]: Token 统计 bug（#728）导致用户看不到真实消耗，进一步加剧"花了钱没效果"的感受
+                - generic [ref=e2108]: 我需要给出有深度的分析，把这个用户的痛苦与之前我们讨论的技术根因联系起来。语气要真诚、专业，不回避问题，但也不要过度情绪化。
+          - generic [ref=e2110]:
+            - generic [ref=e2111]:
+              - text: 这个 issue 的反馈非常真实，甚至可以说
+              - strong [ref=e2112]: 刺耳但精准
+              - text: 。它把 Multica 当前所有深层问题——包括我们之前讨论的 token 消耗、硬编码 workflow、context 累积——
+              - strong [ref=e2113]: 从用户视角串联成了一条完整的"信任崩塌链"
+              - text: 。
+            - separator [ref=e2114]
+            - heading "我的感受：这不是\"agent 不够聪明\"，而是系统架构在惩罚用户" [level=2] [ref=e2115]:
+              - text: 我的感受：这不是"agent 不够聪明"，而是
+              - strong [ref=e2116]: 系统架构在惩罚用户
+            - generic [ref=e2117]:
+              - text: 这个用户的经历让我确认了一个判断：
+              - strong [ref=e2118]: Multica 的 token 消耗问题不是独立的成本问题，而是"质量-成本"双杀问题的症状。
+            - heading "信任崩塌链（用户视角 → 技术根因）" [level=3] [ref=e2119]
+            - generic [ref=e2120]:
+              - banner [ref=e2121]:
+                - generic [ref=e2122]:
+                  - generic [ref=e2123]: plain
+                  - generic [ref=e2124] [cursor=pointer]:
+                    - img [ref=e2125]
+                    - generic [ref=e2128]: 复制
+              - code [ref=e2131]: 用户发了一个简单需求（如"改这行代码"） ↓ Agent 收到 3,400+ tokens 的 CLAUDE.md（Meta-Skill 注入） ↓ Agent 被"说明书"淹没，核心任务信号被稀释（注意力分散） ↓ Agent 机械执行硬编码 workflow：get issue → read metadata → read all comments → status in_progress ↓ 花了 5 分钟、$5 token 在做"合规动作"，还没开始真正解决问题 ↓ Session resume 后 context 累积，agent 在多轮中越来越混乱 ↓ Agent 开始"幻觉"：修改无关文件、报告完成但实际没改、或者改了但改错了 ↓ 用户花了 $10-$100，得到的是"看起来完成了"但实际不可用的结果 ↓ 用户去检查 ticket：看不到具体改了哪些文件、哪个分支、做了什么验证 ↓ 信任崩塌
+            - generic [ref=e2132]: 这个用户说的每一句话，都能在我们之前分析的代码里找到对应：
+            - generic [ref=e2133]:
+              - banner [ref=e2134]:
+                - generic [ref=e2135]:
+                  - generic [ref=e2136]: 表格
+                  - img [ref=e2138] [cursor=pointer]
+                  - img [ref=e2142] [cursor=pointer]
+              - table [ref=e2145]:
+                - rowgroup [ref=e2146]:
+                  - row "用户抱怨 技术根因 对应代码/问题" [ref=e2147]:
+                    - columnheader "用户抱怨" [ref=e2148]
+                    - columnheader "技术根因" [ref=e2149]
+                    - columnheader "对应代码/问题" [ref=e2150]
+                - rowgroup [ref=e2151]:
+                  - row "\"任务反复超出指令范围\" Meta-Skill 的 Workflow 部分过度详细，agent 被\"必须做这 9 步\"的指令淹没，反而弱化了用户的原始需求 runtime_config.go buildMetaSkillContent() 的 9 步硬编码 workflow" [ref=e2152]:
+                    - cell "\"任务反复超出指令范围\"" [ref=e2153]
+                    - cell "Meta-Skill 的 Workflow 部分过度详细，agent 被\"必须做这 9 步\"的指令淹没，反而弱化了用户的原始需求" [ref=e2154]
+                    - cell "runtime_config.go buildMetaSkillContent() 的 9 步硬编码 workflow" [ref=e2155]:
+                      - code [ref=e2156]: runtime_config.go
+                      - code [ref=e2157]: buildMetaSkillContent()
+                      - text: 的 9 步硬编码 workflow
+                  - row "\"未完成的工作被报告为完成\" Workflow 最后一步强制要求 multica issue status in_review，agent 即使没做完也会走这一步 buildMetaSkillContent() 第 8 步：multica issue status in_review" [ref=e2158]:
+                    - cell "\"未完成的工作被报告为完成\"" [ref=e2159]
+                    - cell "Workflow 最后一步强制要求 multica issue status in_review，agent 即使没做完也会走这一步" [ref=e2160]:
+                      - text: Workflow 最后一步强制要求
+                      - code [ref=e2161]: multica issue status in_review
+                      - text: ，agent 即使没做完也会走这一步
+                    - cell "buildMetaSkillContent() 第 8 步：multica issue status in_review" [ref=e2162]:
+                      - code [ref=e2163]: buildMetaSkillContent()
+                      - text: 第 8 步：
+                      - code [ref=e2164]: multica issue status in_review
+                  - row "\"只改了一两行却花了 $5+\" 每轮启动都注入完整 Meta-Skill + 硬编码 workflow 的\"合规动作\"消耗 runtime_config.go + claude.go" [ref=e2165]:
+                    - cell "\"只改了一两行却花了 $5+\"" [ref=e2166]
+                    - cell "每轮启动都注入完整 Meta-Skill + 硬编码 workflow 的\"合规动作\"消耗" [ref=e2167]
+                    - cell "runtime_config.go + claude.go" [ref=e2168]:
+                      - code [ref=e2169]: runtime_config.go
+                      - text: +
+                      - code [ref=e2170]: claude.go
+                  - row "\"多 agent 工作流难以验证谁做了什么\" 缺乏 per-task 的代码变更追踪、分支信息、验证报告 前端/后端缺乏 git diff / branch / validation 的自动上报" [ref=e2171]:
+                    - cell "\"多 agent 工作流难以验证谁做了什么\"" [ref=e2172]
+                    - cell "缺乏 per-task 的代码变更追踪、分支信息、验证报告" [ref=e2173]
+                    - cell "前端/后端缺乏 git diff / branch / validation 的自动上报" [ref=e2174]
+                  - row "\"日志太弱\" Daemon 的 stderr 捕获虽然做了（stderrBuf.Tail()），但前端没有结构化展示 claude.go 有 stderrBuf，但 UI 没有消费" [ref=e2175]:
+                    - cell "\"日志太弱\"" [ref=e2176]
+                    - cell "Daemon 的 stderr 捕获虽然做了（stderrBuf.Tail()），但前端没有结构化展示" [ref=e2177]:
+                      - text: Daemon 的 stderr 捕获虽然做了（
+                      - code [ref=e2178]: stderrBuf.Tail()
+                      - text: ），但前端没有结构化展示
+                    - cell "claude.go 有 stderrBuf，但 UI 没有消费" [ref=e2179]:
+                      - code [ref=e2180]: claude.go
+                      - text: 有
+                      - code [ref=e2181]: stderrBuf
+                      - text: ，但 UI 没有消费
+                  - row "\"ticket 应该显示谁执行、改了什么、验证了什么\" 这是产品层面的运营模板缺失，不是单纯的技术问题 需要新的 API + UI 字段" [ref=e2182]:
+                    - cell "\"ticket 应该显示谁执行、改了什么、验证了什么\"" [ref=e2183]
+                    - cell "这是产品层面的运营模板缺失，不是单纯的技术问题" [ref=e2184]
+                    - cell "需要新的 API + UI 字段" [ref=e2185]
+            - separator [ref=e2186]
+            - heading "最刺痛我的一句话" [level=2] [ref=e2187]
+            - blockquote [ref=e2188]:
+              - strong [ref=e2190]: "\"If you operate the same model with codex or Claude code, the results are pretty good and follow the instructions well. However, the program produces too poor results.\""
+            - generic [ref=e2191]:
+              - text: 这句话是
+              - strong [ref=e2192]: 定罪的证据
+              - text: 。它说明问题不在模型（Claude/Codex 本身能做好），而在
+              - strong [ref=e2193]: Multica 的编排层把模型变笨了
+              - text: 。
+            - list [ref=e2194]:
+              - listitem [ref=e2195]:
+                - generic [ref=e2196]: 同样的 Claude 模型，在原生 CLI 里表现好
+              - listitem [ref=e2197]:
+                - generic [ref=e2198]: 经过 Multica 的 Meta-Skill 注入 + 硬编码 workflow + session 累积后，表现差
+            - generic [ref=e2199]:
+              - text: 这意味着 Multica 的"管理"实际上是在
+              - strong [ref=e2200]: 给模型增加认知负担
+              - text: ，而不是减负。
+            - separator [ref=e2201]
+            - heading "这个 issue 给我们的修改方向带来了什么启示？" [level=2] [ref=e2202]
+            - generic [ref=e2203]: 之前我们讨论修改 Multica 时，优先级是"省 token"。但这个用户的反馈告诉我：
+            - strong [ref=e2205]: 修改的目标不应该是"省 token"，而应该是"让 agent 重新聚焦到用户任务上"。token 节省是副产品。
+            - heading "重新排序修改优先级" [level=3] [ref=e2206]
+            - generic [ref=e2207]:
+              - banner [ref=e2208]:
+                - generic [ref=e2209]:
+                  - generic [ref=e2210]: 表格
+                  - img [ref=e2212] [cursor=pointer]
+                  - img [ref=e2216] [cursor=pointer]
+              - table [ref=e2219]:
+                - rowgroup [ref=e2220]:
+                  - row "原优先级 新优先级 理由" [ref=e2221]:
+                    - columnheader "原优先级" [ref=e2222]
+                    - columnheader "新优先级" [ref=e2223]
+                    - columnheader "理由" [ref=e2224]
+                - rowgroup [ref=e2225]:
+                  - 'row "P0: Meta-Skill 精简 P0: 保留 但目标变了：不是为了\"省 token\"，而是为了\"减少认知干扰，让 agent 聚焦用户指令\"" [ref=e2226]':
+                    - 'cell "P0: Meta-Skill 精简" [ref=e2227]'
+                    - 'cell "P0: 保留" [ref=e2228]':
+                      - strong [ref=e2229]: "P0: 保留"
+                    - cell "但目标变了：不是为了\"省 token\"，而是为了\"减少认知干扰，让 agent 聚焦用户指令\"" [ref=e2230]
+                  - 'row "P0: MCP 透传修复 P1 重要，但属于工具层" [ref=e2231]':
+                    - 'cell "P0: MCP 透传修复" [ref=e2232]'
+                    - cell "P1" [ref=e2233]:
+                      - strong [ref=e2234]: P1
+                    - cell "重要，但属于工具层" [ref=e2235]
+                  - 'row "P1: Session 自动重启 P0: 紧急 Context 累积直接导致\"多轮后混乱\"，这是用户\"超出范围/报告假完成\"的直接原因" [ref=e2236]':
+                    - 'cell "P1: Session 自动重启" [ref=e2237]'
+                    - 'cell "P0: 紧急" [ref=e2238]':
+                      - strong [ref=e2239]: "P0: 紧急"
+                    - cell "Context 累积直接导致\"多轮后混乱\"，这是用户\"超出范围/报告假完成\"的直接原因" [ref=e2240]
+                  - 'row "P2: 前端 Token 可视化 P2 锦上添花" [ref=e2241]':
+                    - 'cell "P2: 前端 Token 可视化" [ref=e2242]'
+                    - cell "P2" [ref=e2243]:
+                      - strong [ref=e2244]: P2
+                    - cell "锦上添花" [ref=e2245]
+            - heading "新增一个之前没讨论的修改方向" [level=3] [ref=e2246]
+            - generic [ref=e2247]:
+              - strong [ref=e2248]: 运营模板 / 执行报告自动化
+              - text: ：
+            - generic [ref=e2249]: 用户明确要求 ticket 应该自动显示：
+            - list [ref=e2250]:
+              - listitem [ref=e2251]:
+                - generic [ref=e2252]: 谁执行了（agent name + runtime）
+              - listitem [ref=e2253]:
+                - generic [ref=e2254]: 实际执行了什么（git diff summary）
+              - listitem [ref=e2255]:
+                - generic [ref=e2256]: 哪个仓库/分支/路径
+              - listitem [ref=e2257]:
+                - generic [ref=e2258]: 改了什么（文件级变更列表）
+              - listitem [ref=e2259]:
+                - generic [ref=e2260]: 做了什么验证（test/lint 结果）
+              - listitem [ref=e2261]:
+                - generic [ref=e2262]: 实际反映到远程端的是什么（PR link / commit hash）
+            - generic [ref=e2263]:
+              - text: 这个
+              - strong [ref=e2264]: 不应该靠 agent 在 comment 里自由发挥来写
+              - text: ，而应该由 Daemon 在任务结束后
+              - strong [ref=e2265]: 自动提取并上报
+              - text: ：
+            - generic [ref=e2266]:
+              - banner [ref=e2267]:
+                - generic [ref=e2268]:
+                  - generic [ref=e2269]: go
+                  - generic [ref=e2270] [cursor=pointer]:
+                    - img [ref=e2271]
+                    - generic [ref=e2274]: 复制
+              - code [ref=e2277]: "// 在 daemon.go 的任务完成钩子中 func reportTaskExecution(taskID string, workDir string) { // 1. git diff --stat // 2. git branch --show-current // 3. git log --oneline -1 // 4. 运行测试/验证命令（如果配置了） // 5. 把结果 POST 到 /api/issues/{id}/execution_report }"
+            - generic [ref=e2278]: 这样 agent 的 comment 可以专注于"为什么改"，而"改了什么"由系统保证准确。
+            - separator [ref=e2279]
+            - heading "一句话总结" [level=2] [ref=e2280]
+            - generic [ref=e2281]:
+              - text: 这个 issue 让我从"技术优化"视角切换到了"用户信任"视角。Multica 当前的问题不是"花太多 token"，而是
+              - strong [ref=e2282]: "\"花了 token 还让用户觉得被欺骗\""
+              - text: 。修改的核心目标应该是：
+              - strong [ref=e2283]: 让 agent 的注意力回到用户指令上，让系统的报告回到客观事实上。
+              - text: 只有这样，token 消耗才是"值得的"。
+        - generic [ref=e2288]: 去修改，你要切换成agent模式吗
+        - generic [ref=e2295]:
+          - generic [ref=e2298]:
+            - generic [ref=e2299] [cursor=pointer]:
+              - generic [ref=e2300]:
+                - img [ref=e2301]
+                - generic [ref=e2303]: 是否使用 Agent 模式完成修改
+              - img [ref=e2305]
+            - generic [ref=e2309]:
+              - generic [ref=e2310]: 用户问我要不要切换成 agent 模式去修改 Multica。这是一个关于工作方式的询问。
+              - generic [ref=e2311]: 我需要：
+              - list [ref=e2312]:
+                - listitem [ref=e2313]:
+                  - generic [ref=e2314]: 理解"agent 模式"在这里的含义——用户可能指的是我之前推荐的那些 agent 协作框架（LangGraph、OpenAI Agents SDK 等），或者是指我作为 AI 助手的工作模式
+                - listitem [ref=e2315]:
+                  - generic [ref=e2316]: 结合上下文：用户之前让我分析 Multica 的问题，现在问我要不要"切换成 agent 模式"去修改
+                - listitem [ref=e2317]:
+                  - generic [ref=e2318]: 给出明确的回答
+              - generic [ref=e2319]: 从上下文看，用户是在问：既然 Multica 有问题，我（AI）要不要切换到某种 agent 模式来完成修改任务？
+              - generic [ref=e2320]: 但实际上，我作为 Kimi，当前就是在对话模式中。用户可能是在问：
+              - list [ref=e2321]:
+                - listitem [ref=e2322]:
+                  - generic [ref=e2323]: 要不要我用某种 agent 框架（如 LangGraph）来组织修改工作？
+                - listitem [ref=e2324]:
+                  - generic [ref=e2325]: 或者要不要我切换到某种"agentic"的工作流？
+              - generic [ref=e2326]: 我应该：
+              - list [ref=e2327]:
+                - listitem [ref=e2328]:
+                  - generic [ref=e2329]: 澄清"agent 模式"的含义
+                - listitem [ref=e2330]:
+                  - generic [ref=e2331]: 给出实际可行的建议：我可以直接生成修改代码，但修改 Multica 需要编译、测试、PR 等，这些需要用户的本地环境
+                - listitem [ref=e2332]:
+                  - generic [ref=e2333]: 说明我能做什么（生成 patch、提供修改方案、解释代码），以及需要用户配合什么（本地编译测试、提交 PR）
+              - generic [ref=e2334]: 让我给出一个务实、直接、不绕弯子的回答。
+          - generic [ref=e2336]:
+            - generic [ref=e2337]:
+              - text: 不需要切换什么模式，
+              - strong [ref=e2338]: 我现在就能直接给你改
+              - text: 。但得说清楚我能做到哪一步，以及你需要配合什么。
+            - separator [ref=e2339]
+            - heading "我能直接做的（现在就开始）" [level=2] [ref=e2340]
+            - heading "1. 生成完整 Patch 文件" [level=3] [ref=e2341]
+            - generic [ref=e2342]:
+              - text: 我可以基于
+              - code [ref=e2343]: multica-ai/multica
+              - text: 的 main 分支最新代码，生成可直接
+              - code [ref=e2344]: git apply
+              - text: 的 patch：
+            - list [ref=e2345]:
+              - listitem [ref=e2346]:
+                - generic [ref=e2347]:
+                  - code [ref=e2348]: 0001-runtime-config-conditional-meta-skill.patch
+                  - text: — 条件化 Meta-Skill 注入
+              - listitem [ref=e2349]:
+                - generic [ref=e2350]:
+                  - code [ref=e2351]: 0002-claude-mcp-pass-through.patch
+                  - text: — MCP 透传修复
+              - listitem [ref=e2352]:
+                - generic [ref=e2353]:
+                  - code [ref=e2354]: 0003-daemon-session-context-monitor.patch
+                  - text: — Session 上下文监控 + 自动重启阈值
+            - heading "2. 提供修改后的完整文件" [level=3] [ref=e2355]
+            - generic [ref=e2356]:
+              - text: 如果你不想打 patch，我可以直接输出修改后的
+              - code [ref=e2357]: runtime_config.go
+              - text: 、
+              - code [ref=e2358]: claude.go
+              - text: 、
+              - code [ref=e2359]: daemon.go
+              - text: 完整代码，你复制替换即可。
+            - heading "3. 解释每一处改动的理由和风险" [level=3] [ref=e2360]
+            - generic [ref=e2361]: 每行改动我都会标注：
+            - list [ref=e2362]:
+              - listitem [ref=e2363]:
+                - generic [ref=e2364]:
+                  - strong [ref=e2365]: 为什么改
+                  - text: ：对应哪个 issue/痛点
+              - listitem [ref=e2366]:
+                - generic [ref=e2367]:
+                  - strong [ref=e2368]: 测试建议
+                  - text: ：怎么验证没改坏
+              - listitem [ref=e2369]:
+                - generic [ref=e2370]:
+                  - strong [ref=e2371]: 回退成本
+                  - text: ：如果出问题，1 行回退还是整块回退
+            - separator [ref=e2372]
+            - heading "需要你配合的（没法远程替你干）" [level=2] [ref=e2373]
+            - generic [ref=e2374]:
+              - banner [ref=e2375]:
+                - generic [ref=e2376]:
+                  - generic [ref=e2377]: 表格
+                  - img [ref=e2379] [cursor=pointer]
+                  - img [ref=e2383] [cursor=pointer]
+              - table [ref=e2386]:
+                - rowgroup [ref=e2387]:
+                  - row "环节 你能做的 我能做的" [ref=e2388]:
+                    - columnheader "环节" [ref=e2389]
+                    - columnheader "你能做的" [ref=e2390]
+                    - columnheader "我能做的" [ref=e2391]
+                - rowgroup [ref=e2392]:
+                  - row "编译测试 make dev / go test 告诉你测哪些 case" [ref=e2393]:
+                    - cell "编译测试" [ref=e2394]:
+                      - strong [ref=e2395]: 编译测试
+                    - cell "make dev / go test" [ref=e2396]:
+                      - code [ref=e2397]: make dev
+                      - text: /
+                      - code [ref=e2398]: go test
+                    - cell "告诉你测哪些 case" [ref=e2399]
+                  - row "本地验证 跑 3-5 个真实 issue，对比前后 token 消耗 给你对照实验的 checklist" [ref=e2400]:
+                    - cell "本地验证" [ref=e2401]:
+                      - strong [ref=e2402]: 本地验证
+                    - cell "跑 3-5 个真实 issue，对比前后 token 消耗" [ref=e2403]
+                    - cell "给你对照实验的 checklist" [ref=e2404]
+                  - 'row "提交 PR git push + GitHub PR 帮你写 PR description（关联 #1579 #669 #728 #2038）" [ref=e2405]':
+                    - cell "提交 PR" [ref=e2406]:
+                      - strong [ref=e2407]: 提交 PR
+                    - cell "git push + GitHub PR" [ref=e2408]:
+                      - code [ref=e2409]: git push
+                      - text: + GitHub PR
+                    - 'cell "帮你写 PR description（关联 #1579 #669 #728 #2038）" [ref=e2410]'
+                  - row "Code Review 回应 维护者如果问问题，你来回复 帮你准备回复话术" [ref=e2411]:
+                    - cell "Code Review 回应" [ref=e2412]:
+                      - strong [ref=e2413]: Code Review 回应
+                    - cell "维护者如果问问题，你来回复" [ref=e2414]
+                    - cell "帮你准备回复话术" [ref=e2415]
+            - separator [ref=e2416]
+            - heading "现在就开始？" [level=2] [ref=e2417]
+            - generic [ref=e2418]: 如果你说"好"，我立刻按这个顺序输出：
+            - generic [ref=e2419]:
+              - strong [ref=e2420]: 第一轮
+              - text: ：
+              - code [ref=e2421]: runtime_config.go
+              - text: 的保守精简版（砍掉 Attachments + Codex-specific + Metadata 语义压缩 + Mentions 精简）+
+              - code [ref=e2422]: claude.go
+              - text: 的 MCP 透传修复
+            - generic [ref=e2423]:
+              - strong [ref=e2424]: 第二轮
+              - text: ：
+              - code [ref=e2425]: daemon.go
+              - text: 的 Session 上下文监控（基于
+              - code [ref=e2426]: modelUsage
+              - text: 的阈值判断 + 自动重启逻辑）
+            - generic [ref=e2427]:
+              - strong [ref=e2428]: 第三轮
+              - text: ：运营模板自动上报（git diff / branch / validation 的自动提取）
+            - generic [ref=e2429]:
+              - text: 你选：
+              - strong [ref=e2430]: "\"先给第一轮\""
+              - text: 还是
+              - strong [ref=e2431]: "\"三轮一起输出\""
+              - text: ？
+        - generic [ref=e2436]: 好
+        - generic [ref=e2442]:
+          - generic [ref=e2446]:
+            - generic [ref=e2447] [cursor=pointer]:
+              - generic [ref=e2448]:
+                - img [ref=e2449]
+                - generic [ref=e2451]: mcpConfigPath 条件添加
+              - img [ref=e2453]
+            - generic [ref=e2457]:
+              - generic [ref=e2458]: 用户说"好"，意味着要我输出修改方案。我应该先给出第一轮的 patch：runtime_config.go 的保守精简 + claude.go 的 MCP 透传修复。
+              - generic [ref=e2459]: 我需要：
+              - list [ref=e2460]:
+                - listitem [ref=e2461]:
+                  - generic [ref=e2462]: 基于之前看到的 runtime_config.go 代码，做条件化修改
+                - listitem [ref=e2463]:
+                  - generic [ref=e2464]: 基于 claude.go 的代码，修复 MCP 透传
+              - generic [ref=e2465]: 让我先整理一下具体的修改点：
+              - strong [ref=e2467]: runtime_config.go 修改：
+              - list [ref=e2468]:
+                - listitem [ref=e2469]:
+                  - generic [ref=e2470]: 在 TaskContextForEnv 中增加 BriefMode 字段（或者更简单地，直接在 buildMetaSkillContent 中做条件判断）
+                - listitem [ref=e2471]:
+                  - generic [ref=e2472]: 精简以下部分：
+                  - list [ref=e2473]:
+                    - listitem [ref=e2474]:
+                      - generic [ref=e2475]: Attachments 模块（~80 tokens）— 条件化，只在有附件时注入
+                    - listitem [ref=e2476]:
+                      - generic [ref=e2477]: Codex-Specific 格式 — 只在 provider == "codex" 时注入（已经是条件化的，但确认一下）
+                    - listitem [ref=e2478]:
+                      - generic [ref=e2479]: Issue Metadata 语义 — 从 ~600 tokens 压缩到 ~100 tokens
+                    - listitem [ref=e2480]:
+                      - generic [ref=e2481]: Mentions 规则 — 从 ~250 tokens 压缩到 ~50 tokens
+                    - listitem [ref=e2482]:
+                      - generic [ref=e2483]: Sub-issue Creation — 条件化，只在有 IssueID 且非 chat/quickcreate/autopilot 时注入（已经是条件化的）
+                    - listitem [ref=e2484]:
+                      - generic [ref=e2485]: Available Commands 详细说明 — 压缩为速查表
+              - generic [ref=e2486]: 等等，我需要更仔细地看一下代码。从之前获取的 runtime_config.go 代码来看：
+              - list [ref=e2487]:
+                - listitem [ref=e2488]:
+                  - generic [ref=e2489]: Attachments 部分是无条件注入的（在 buildMetaSkillContent 末尾）
+                - listitem [ref=e2490]:
+                  - generic [ref=e2491]:
+                    - text: Codex-Specific 已经是条件化的：
+                    - code [ref=e2492]: if provider == "codex"
+                - listitem [ref=e2493]:
+                  - generic [ref=e2494]:
+                    - text: Issue Metadata 是条件化的：
+                    - code [ref=e2495]: if hasIssueContext
+                - listitem [ref=e2496]:
+                  - generic [ref=e2497]: Sub-issue Creation 也是条件化的
+                - listitem [ref=e2498]:
+                  - generic [ref=e2499]: Mentions 是无条件注入的
+                - listitem [ref=e2500]:
+                  - generic [ref=e2501]: "\"Important: Always Use the multica CLI\" 是无条件注入的"
+                - listitem [ref=e2502]:
+                  - generic [ref=e2503]: Output 规则是条件化的（根据任务类型）
+              - generic [ref=e2504]: 所以保守精简策略：
+              - list [ref=e2505]:
+                - listitem [ref=e2506]:
+                  - generic [ref=e2507]: 砍掉 Attachments 模块（除非任务有附件）
+                - listitem [ref=e2508]:
+                  - generic [ref=e2509]: 压缩 Mentions 规则（从详细规则改为一句话警告）
+                - listitem [ref=e2510]:
+                  - generic [ref=e2511]: 压缩 Issue Metadata 语义（从长篇大论改为精简版）
+                - listitem [ref=e2512]:
+                  - generic [ref=e2513]: 压缩 Available Commands 的说明文字（去掉冗长的解释）
+              - generic [ref=e2514]: 但用户要的是可以直接用的 patch，我需要生成具体的代码修改。
+              - generic [ref=e2515]: 让我重新设计修改方案：
+              - strong [ref=e2517]: 方案：增加 BriefMode 字段
+              - generic [ref=e2518]: 在 TaskContextForEnv 结构体中增加 BriefMode string。
+              - generic [ref=e2519]: 但等等，TaskContextForEnv 的定义我没在之前的代码片段中看到完整定义。我需要假设它的位置。
+              - generic [ref=e2520]: 实际上，更安全的做法是：不改动结构体，而是在 buildMetaSkillContent 中增加一个基于环境变量或简单条件判断的精简模式。或者，更直接地，修改 buildMetaSkillContent 函数，把部分内容变为"可精简"。
+              - generic [ref=e2521]: 但用户要的是能直接 apply 的 patch，我需要基于实际代码生成。
+              - generic [ref=e2522]: 让我重新看一下之前获取的 runtime_config.go 的代码结构：
+              - generic [ref=e2523]: 代码中已经有：
+              - list [ref=e2524]:
+                - listitem [ref=e2525]:
+                  - code [ref=e2527]: buildMetaSkillContent(provider string, ctx TaskContextForEnv) string
+                - listitem [ref=e2528]:
+                  - generic [ref=e2529]:
+                    - text: 各种条件判断：
+                    - code [ref=e2530]: if provider == "codex"
+                    - text: ","
+                    - code [ref=e2531]: if hasIssueContext
+                    - text: ","
+                    - code [ref=e2532]: if len(ctx.AgentSkills) > 0
+                    - text: 等
+              - generic [ref=e2533]: 我的修改计划：
+              - list [ref=e2534]:
+                - listitem [ref=e2535]:
+                  - generic [ref=e2536]:
+                    - strong [ref=e2537]:
+                      - text: 在 TaskContextForEnv 中增加
+                      - code [ref=e2538]: BriefMode string
+                    - text: — 但这需要看到结构体定义。如果看不到，我可以改用函数参数或者环境变量方式。
+              - generic [ref=e2539]: 实际上，为了最小化改动和避免破坏现有 API，我可以：
+              - list [ref=e2540]:
+                - listitem [ref=e2541]:
+                  - generic [ref=e2542]:
+                    - text: 在
+                    - code [ref=e2543]: buildMetaSkillContent
+                    - text: 开头检查环境变量
+                    - code [ref=e2544]: MULTICA_BRIEF_MODE
+                    - text: 或简单地在函数内部增加一个
+                    - code [ref=e2545]: compact
+                    - text: 参数。
+              - generic [ref=e2546]:
+                - text: 但最好的方式是修改
+                - code [ref=e2547]: TaskContextForEnv
+                - text: ，增加
+                - code [ref=e2548]: BriefMode string
+                - text: 。
+              - generic [ref=e2549]: 由于我没有看到 TaskContextForEnv 的完整定义（它在代码的前面部分），我需要假设它的位置。
+              - generic [ref=e2550]:
+                - text: 让我换个思路：先生成一个
+                - strong [ref=e2551]: 最小侵入式
+                - text: 的 patch，只修改
+                - code [ref=e2552]: buildMetaSkillContent
+                - text: 函数的内容，通过局部变量
+                - code [ref=e2553]: compactMode
+                - text: 来控制，而不是修改结构体。这样更安全，不需要知道结构体定义在哪里。
+              - strong [ref=e2555]: 具体修改点：
+              - heading "runtime_config.go" [level=3] [ref=e2556]
+              - list [ref=e2557]:
+                - listitem [ref=e2558]:
+                  - generic [ref=e2559]:
+                    - text: 在
+                    - code [ref=e2560]: buildMetaSkillContent
+                    - text: 开头增加：
+              - generic [ref=e2561]:
+                - banner [ref=e2562]:
+                  - generic [ref=e2563]:
+                    - generic [ref=e2564]: go
+                    - generic [ref=e2565] [cursor=pointer]:
+                      - img [ref=e2566]
+                      - generic [ref=e2569]: 复制
+                - code [ref=e2572]: compactMode := os.Getenv("MULTICA_COMPACT_BRIEF") == "1"
+              - list [ref=e2573]:
+                - listitem [ref=e2574]:
+                  - generic [ref=e2575]:
+                    - strong [ref=e2576]: Attachments 部分
+                    - text: ：条件化
+              - generic [ref=e2577]:
+                - banner [ref=e2578]:
+                  - generic [ref=e2579]:
+                    - generic [ref=e2580]: go
+                    - generic [ref=e2581] [cursor=pointer]:
+                      - img [ref=e2582]
+                      - generic [ref=e2585]: 复制
+                - code [ref=e2588]: "if !compactMode { // 原有 Attachments 代码 } else { b.WriteString(\"## Attachments\\n\\nAttachments may be included. Use `multica attachment --help` when needed.\\n\\n\") }"
+              - list [ref=e2589]:
+                - listitem [ref=e2590]:
+                  - generic [ref=e2591]:
+                    - strong [ref=e2592]: Mentions 部分
+                    - text: ：精简 原代码 ~250 tokens 的详细规则 → 改为 ~50 tokens 的核心警告
+                - listitem [ref=e2593]:
+                  - generic [ref=e2594]:
+                    - strong [ref=e2595]: Issue Metadata 部分
+                    - text: ：精简（但保留结构） 原代码 ~600 tokens → 改为 ~150 tokens 的精简版
+                - listitem [ref=e2596]:
+                  - generic [ref=e2597]:
+                    - strong [ref=e2598]: Available Commands 详细说明
+                    - text: ：压缩 原代码中有很多详细解释，可以精简。
+                - listitem [ref=e2599]:
+                  - generic [ref=e2600]:
+                    - strong [ref=e2601]: Output 部分
+                    - text: ：保持现状（已经是条件化的）
+              - heading "claude.go" [level=3] [ref=e2602]
+              - list [ref=e2603]:
+                - listitem [ref=e2604]:
+                  - generic [ref=e2605]:
+                    - text: 修改
+                    - code [ref=e2606]: buildClaudeArgs
+                    - text: ：
+              - generic [ref=e2607]:
+                - banner [ref=e2608]:
+                  - generic [ref=e2609]:
+                    - generic [ref=e2610]: go
+                    - generic [ref=e2611] [cursor=pointer]:
+                      - img [ref=e2612]
+                      - generic [ref=e2615]: 复制
+                - code [ref=e2618]: "// 修改 --strict-mcp-config 的逻辑 if len(opts.McpConfig) > 0 { args = append(args, \"--mcp-config\", mcpConfigPath) args = append(args, \"--strict-mcp-config\") } else { // 不强制 strict-mcp-config，允许继承用户全局 MCP }"
+              - generic [ref=e2619]:
+                - text: 等等，我需要看一下
+                - code [ref=e2620]: buildClaudeArgs
+                - text: 的当前代码。从之前获取的代码中：
+              - generic [ref=e2621]:
+                - banner [ref=e2622]:
+                  - generic [ref=e2623]:
+                    - generic [ref=e2624]: go
+                    - generic [ref=e2625] [cursor=pointer]:
+                      - img [ref=e2626]
+                      - generic [ref=e2629]: 复制
+                - code [ref=e2632]: "args := []string{ \"-p\", \"--output-format\", \"stream-json\", \"--input-format\", \"stream-json\", \"--verbose\", \"--strict-mcp-config\", \"--permission-mode\", \"bypassPermissions\", // ... }"
+              - generic [ref=e2633]:
+                - text: 而 MCP 配置的处理在
+                - code [ref=e2634]: Execute
+                - text: 函数中：
+              - generic [ref=e2635]:
+                - banner [ref=e2636]:
+                  - generic [ref=e2637]:
+                    - generic [ref=e2638]: go
+                    - generic [ref=e2639] [cursor=pointer]:
+                      - img [ref=e2640]
+                      - generic [ref=e2643]: 复制
+                - code [ref=e2646]: "if len(opts.McpConfig) > 0 { path, err := writeMcpConfigToTemp(opts.McpConfig) // ... args = append(args, \"--mcp-config\", mcpConfigPath) }"
+              - generic [ref=e2647]:
+                - text: 所以当前逻辑是：即使
+                - code [ref=e2648]: opts.McpConfig
+                - text: 为空，也会传
+                - code [ref=e2649]: "--strict-mcp-config"
+                - text: ，这会导致 Claude Code 忽略用户全局 MCP 配置。
+              - generic [ref=e2650]: 修复方案：
+              - generic [ref=e2651]:
+                - banner [ref=e2652]:
+                  - generic [ref=e2653]:
+                    - generic [ref=e2654]: go
+                    - generic [ref=e2655] [cursor=pointer]:
+                      - img [ref=e2656]
+                      - generic [ref=e2659]: 复制
+                - code [ref=e2662]: "args := []string{ \"-p\", \"--output-format\", \"stream-json\", \"--input-format\", \"stream-json\", \"--verbose\", // \"--strict-mcp-config\", // 移出固定列表 \"--permission-mode\", \"bypassPermissions\", // ... } // 在 MCP 配置处理之后 if mcpConfigPath != \"\" { args = append(args, \"--mcp-config\", mcpConfigPath) args = append(args, \"--strict-mcp-config\") // 只在显式提供 MCP 配置时 strict } else { // 不传 --strict-mcp-config，允许 Claude Code 读取 ~/.claude/mcp-config.json }"
+              - generic [ref=e2663]:
+                - text: 但是，我需要确保
+                - code [ref=e2664]: mcpConfigPath
+                - text: 变量在
+                - code [ref=e2665]: buildClaudeArgs
+                - text: 中可访问。当前
+                - code [ref=e2666]: mcpConfigPath
+                - text: 是在
+                - code [ref=e2667]: Execute
+                - text: 函数中定义的局部变量，而
+                - code [ref=e2668]: buildClaudeArgs
+                - text: 只接收
+                - code [ref=e2669]: opts ExecOptions
+                - text: 和
+                - code [ref=e2670]: logger
+                - text: 。
+              - generic [ref=e2671]: 让我重新看一下代码结构...
+              - generic [ref=e2672]:
+                - text: 在
+                - code [ref=e2673]: Execute
+                - text: 中：
+              - generic [ref=e2674]:
+                - banner [ref=e2675]:
+                  - generic [ref=e2676]:
+                    - generic [ref=e2677]: go
+                    - generic [ref=e2678] [cursor=pointer]:
+                      - img [ref=e2679]
+                      - generic [ref=e2682]: 复制
+                - code [ref=e2685]: "args := buildClaudeArgs(opts, b.cfg.Logger) var mcpConfigPath string // ... if len(opts.McpConfig) > 0 { // ... mcpConfigPath = path args = append(args, \"--mcp-config\", mcpConfigPath) }"
+              - generic [ref=e2686]:
+                - text: 啊！所以
+                - code [ref=e2687]: mcpConfigPath
+                - text: 是在
+                - code [ref=e2688]: buildClaudeArgs
+                - text: 之后处理的。
+                - code [ref=e2689]: buildClaudeArgs
+                - text: 返回基础参数，然后
+                - code [ref=e2690]: Execute
+                - text: 再追加
+                - code [ref=e2691]: "--mcp-config"
+                - text: 。
+              - generic [ref=e2692]:
+                - text: 但是
+                - code [ref=e2693]: "--strict-mcp-config"
+                - text: 是在
+                - code [ref=e2694]: buildClaudeArgs
+                - text: 中硬编码的。
+              - generic [ref=e2695]: 所以修复很简单：
+              - list [ref=e2696]:
+                - listitem [ref=e2697]:
+                  - generic [ref=e2698]:
+                    - text: 从
+                    - code [ref=e2699]: buildClaudeArgs
+                    - text: 中移除
+                    - code [ref=e2700]: "--strict-mcp-config"
+                - listitem [ref=e2701]:
+                  - generic [ref=e2702]:
+                    - text: 在
+                    - code [ref=e2703]: Execute
+                    - text: 中，当
+                    - code [ref=e2704]: mcpConfigPath != ""
+                    - text: 时，再追加
+                    - code [ref=e2705]: "--strict-mcp-config"
+              - generic [ref=e2706]:
+                - text: 或者更简单地：直接修改
+                - code [ref=e2707]: buildClaudeArgs
+                - text: ，把
+                - code [ref=e2708]: "--strict-mcp-config"
+                - text: 移除，然后在
+                - code [ref=e2709]: Execute
+                - text: 的 MCP 处理块中追加。
+              - generic [ref=e2710]: 让我再仔细看一下代码...
+              - generic [ref=e2711]:
+                - text: 在
+                - code [ref=e2712]: buildClaudeArgs
+                - text: 中：
+              - generic [ref=e2713]:
+                - banner [ref=e2714]:
+                  - generic [ref=e2715]:
+                    - generic [ref=e2716]: go
+                    - generic [ref=e2717] [cursor=pointer]:
+                      - img [ref=e2718]
+                      - generic [ref=e2721]: 复制
+                - code [ref=e2724]: "args := []string{ \"-p\", \"--output-format\", \"stream-json\", \"--input-format\", \"stream-json\", \"--verbose\", \"--strict-mcp-config\", \"--permission-mode\", \"bypassPermissions\", // ... }"
+              - generic [ref=e2725]:
+                - text: 在
+                - code [ref=e2726]: Execute
+                - text: 中：
+              - generic [ref=e2727]:
+                - banner [ref=e2728]:
+                  - generic [ref=e2729]:
+                    - generic [ref=e2730]: go
+                    - generic [ref=e2731] [cursor=pointer]:
+                      - img [ref=e2732]
+                      - generic [ref=e2735]: 复制
+                - code [ref=e2738]: "args := buildClaudeArgs(opts, b.cfg.Logger) var mcpConfigPath string // ... if len(opts.McpConfig) > 0 { // ... mcpConfigPath = path args = append(args, \"--mcp-config\", mcpConfigPath) }"
+              - generic [ref=e2739]: 所以修改方案：
+              - list [ref=e2740]:
+                - listitem [ref=e2741]:
+                  - generic [ref=e2742]:
+                    - code [ref=e2743]: buildClaudeArgs
+                    - text: 中移除
+                    - code [ref=e2744]: "\"--strict-mcp-config\""
+                - listitem [ref=e2745]:
+                  - generic [ref=e2746]:
+                    - code [ref=e2747]: Execute
+                    - text: 中在
+                    - code [ref=e2748]: args = append(args, "--mcp-config", mcpConfigPath)
+                    - text: 后面加
+                    - code [ref=e2749]: args = append(args, "--strict-mcp-config")
+              - generic [ref=e2750]:
+                - text: 这样当
+                - code [ref=e2751]: opts.McpConfig
+                - text: 为空时，不会传
+                - code [ref=e2752]: "--strict-mcp-config"
+                - text: ，Claude Code 就会读取用户全局 MCP 配置。
+              - separator [ref=e2753]
+              - generic [ref=e2754]:
+                - text: 现在来生成 patch。由于我无法直接访问用户的文件系统，我需要输出 patch 内容，用户保存为
+                - code [ref=e2755]: .patch
+                - text: 文件后 apply。
+              - generic [ref=e2756]: 或者，我可以输出修改后的文件片段，用户手动替换。
+              - generic [ref=e2757]: 考虑到用户说"去修改"，我应该给最直接可用的东西。让我生成一个综合的 patch 文件内容。
+              - generic [ref=e2758]: 但等等，我需要确保 patch 的上下文行（context lines）足够准确，否则 patch 会失败。由于我之前获取的代码是完整的文件内容，我可以基于那个来生成 patch。
+              - generic [ref=e2759]: 让我先生成 runtime_config.go 的修改。
+              - strong [ref=e2761]: "修改 1: runtime_config.go — 保守精简 Meta-Skill"
+              - generic [ref=e2762]: 我需要确定具体的修改点。让我基于之前看到的代码，规划以下修改：
+              - list [ref=e2763]:
+                - listitem [ref=e2764]:
+                  - generic [ref=e2765]:
+                    - text: 在
+                    - code [ref=e2766]: buildMetaSkillContent
+                    - text: 中增加
+                    - code [ref=e2767]: compactMode
+                    - text: 开关
+                - listitem [ref=e2768]:
+                  - generic [ref=e2769]: 精简 Mentions 部分
+                - listitem [ref=e2770]:
+                  - generic [ref=e2771]: 精简/条件化 Attachments 部分
+                - listitem [ref=e2772]:
+                  - generic [ref=e2773]: 精简 Issue Metadata 部分
+                - listitem [ref=e2774]:
+                  - generic [ref=e2775]: 精简 Available Commands 的说明
+              - generic [ref=e2776]: 让我写出修改后的代码片段：
+              - strong [ref=e2778]: 原代码（Mentions 部分）：
+              - generic [ref=e2779]:
+                - banner [ref=e2780]:
+                  - generic [ref=e2781]:
+                    - generic [ref=e2782]: go
+                    - generic [ref=e2783] [cursor=pointer]:
+                      - img [ref=e2784]
+                      - generic [ref=e2787]: 复制
+                - code [ref=e2790]: "b.WriteString(\"## Mentions\\n\\n\") b.WriteString(\"Mention links are **side-effecting actions**, not just formatting:\\n\\n\") b.WriteString(\"- `[MUL-123](mention://issue/)` — clickable link to an issue (safe, no side effect)\\n\") b.WriteString(\"- `[@Name](mention://member/)` — **sends a notification to a human**\\n\") b.WriteString(\"- `[@Name](mention://agent/)` — **enqueues a new run for that agent**\\n\\n\") b.WriteString(\"### When NOT to use a mention link\\n\\n\") b.WriteString(\"-"
+          - generic [ref=e2791]: 已停止输出
+      - contentinfo [ref=e2792]:
+        - generic [ref=e2793]:
+          - generic [ref=e2794]: 内容由AI生成，请仔细甄别
+          - generic [ref=e2795]: © 2026 北京月之暗面科技有限公司
+          - link "京ICP备2023011302号-14" [ref=e2796] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/#/Integrated/recordQuery
+          - link "京B2-20240852" [ref=e2797] [cursor=pointer]:
+            - /url: https://tsm.miit.gov.cn/dxxzsp/xkz/xkzgl/resource/qiyesearch.jsp?num=%25E4%25BA%25ACB2-20240852&type=xuke
+          - link "京公网安备11010802043150号" [ref=e2798] [cursor=pointer]:
+            - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802043150

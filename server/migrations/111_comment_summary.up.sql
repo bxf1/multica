@@ -1,0 +1,1 @@
+ALTER TABLE comment ADD COLUMN summary TEXT NOT NULL DEFAULT '';
